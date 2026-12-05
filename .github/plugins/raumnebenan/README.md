@@ -7,7 +7,12 @@ The raumnebenan plugin connects compatible agent clients to the product thinking
 - **MCP server**: `https://www.raumnebenan.de/mcp`, configured in [mcp.json](mcp.json).
 - **Knowledge tools**: Search and browse product thinking articles, retrieve article content, explore stories, and look up glossary definitions.
 
-- **Skills**: [opportunity-canvas](skills/opportunity-canvas/README.md) — generates an evidence-aware Opportunity Canvas for an existing product. [stakeholder-map](skills/stakeholder-map/README.md) — generates an evidence-aware stakeholder map (all map variations) for an application or service. [five-whys](skills/five-whys/README.md) — reduces uncertainty with the 5 Whys technique: separates wants from needs and causes from symptoms, and ends with a table of the questions and answers.
+- **Skills**:
+  - [opportunity-canvas](skills/opportunity-canvas/README.md) — generates an evidence-aware Opportunity Canvas for an existing product.
+  - [stakeholder-map](skills/stakeholder-map/README.md) — generates an evidence-aware stakeholder map (all map variations) for an application or service.
+  - [five-whys](skills/five-whys/README.md) — reduces uncertainty with the 5 Whys technique: separates wants from needs and causes from symptoms, and ends with a table of the questions and answers.
+  - [create-okrs](skills/create-okrs/README.md) — turns an objective into Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps.
+  - [plan-workshop](skills/plan-workshop/README.md) — plans a co-creation workshop (on-site or remote) with a realistic schedule, activities that build on each other, a preparation checklist and facilitation tips.
 
 This package contains no custom agents. Skill and agent blueprints are maintained separately in the [plugin template](../raumnebenan-template/README.md).
 

@@ -78,6 +78,8 @@ Add the following to your `claude_desktop_config.json`:
   - `opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/opportunity-canvas/  README.md).
   - `stakeholder-map`: Generate an evidence-aware stakeholder map (power/interest matrix, impact radars, supporters and opponents, relationship network) for an application or service, saved to `.rn-stakeholder/<application-id>/`. See [its README](.github/plugins/raumnebenan/skills/stakeholder-map/README.md).
   - `five-whys`: Reduce uncertainty about a problem, request, requirement or observation with the 5 Whys technique (wants vs. needs, causes vs. symptoms), saved as a Markdown table to `.rn-discovery/five-whys/<id>/`. See [its README](.github/plugins/raumnebenan/skills/five-whys/README.md).
+  - `create-okrs`: Turn an objective into measurable Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps, saved as a Markdown table to `.rn-discovery/okrs/<objective-id>/`. See [its README](.github/plugins/raumnebenan/skills/create-okrs/README.md).
+  - `plan-workshop`: Plan a co-creation workshop (on-site or remote) with a realistic, evidence-based schedule, activities that build on each other, a preparation checklist and facilitation tips, saved as Markdown plus a time-axis HTML visualization to `.rn-workshops/<workshop-id>/`. See [its README](.github/plugins/raumnebenan/skills/plan-workshop/README.md).
 
 ---
 
@@ -94,8 +96,10 @@ Add the following to your `claude_desktop_config.json`:
 │       │   ├── plugin.json                  # Manifest (Agent Plugins v1.0.0)
 │       │   ├── mcp.json                     # MCP server config (https://www.raumnebenan.de/mcp)
 │       │   ├── skills/
+│       │   │   ├── create-okrs/             # Create OKRs skill (SKILL.md, README.md, templates/)
 │       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/, resources/)
 │       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
+│       │   │   ├── plan-workshop/           # Plan Workshop skill (SKILL.md, README.md, templates/, resources/, scripts/)
 │       │   │   └── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   ├── README.md                    # Package documentation
 │       │   └── CHANGELOG.md                 # Version changelog
