@@ -94,7 +94,7 @@ Add the following to your `claude_desktop_config.json`:
 │       │   ├── plugin.json                  # Manifest (Agent Plugins v1.0.0)
 │       │   ├── mcp.json                     # MCP server config (https://www.raumnebenan.de/mcp)
 │       │   ├── skills/
-│       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/)
+│       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/, resources/)
 │       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
 │       │   │   └── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   ├── README.md                    # Package documentation

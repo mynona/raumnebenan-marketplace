@@ -36,6 +36,12 @@ author: "unknown"
 1. ... (evidence needed: ...; explore with: team / user research / business / technical lead)
 2. ...
 
+# Bias watch
+
+- Round ... (or: starting point): possible ... (signal: ...; probed: "Why ...?", effect: answer refined | evidence named | no change)
+- Round ...: possible ... (signal: ...; not probed: to check with "Why ...?")
+- (or: no bias signal noticed; this does not mean the chain is bias-free)
+
 # Facilitation notes
 
 - Well supported: ...
