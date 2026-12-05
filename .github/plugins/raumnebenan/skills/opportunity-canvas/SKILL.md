@@ -142,10 +142,10 @@ Rules:
 9. **Read `templates/opportunity-canvas.md` now — the schema is only in that file and is not restated here.** Use it once per selected opportunity. Replace placeholders and ellipses; repeat numbered items as required. Replace `<source-reference>` with the source path, ticket key, or "supplied in chat". Show the result to the user and save it.
    - Folder: the folder the user names; otherwise `.rn-discovery/opportunities/` in the workspace root (`.rn-discovery/` is the shared root of the raumnebenan discovery skills; `opportunities/` holds one subfolder per opportunity so that later discovery artifacts of the same opportunity can live next to its canvas).
    - Save each canvas in its own opportunity subfolder:
-     `<folder>/<opportunity-id>/<opportunity-id>-opportunity-canvas.md`
+     `<folder>/<opportunity-id>/opportunity-canvas.md` (the folder carries the opportunity name, so the file is just `opportunity-canvas`)
    - Derive `<opportunity-id>` from the user-provided opportunity name: lower-case kebab-case, ASCII only (e.g. "Slow checkout on mobile" → `slow-checkout-on-mobile`). It is the folder name and the filename prefix.
 10. **Render the human-readable visualization.** After the Markdown canvas is saved, use `templates/opportunity-canvas.html` (already read for the Interview; re-read it if it is no longer in context) and render it once per saved canvas, using only the content of the saved Markdown file (no new content, no reordering).
-    - Save next to the Markdown file with the same base name: `<folder>/<opportunity-id>/<output-file-slug>.html`
+    - Save next to the Markdown file with the same base name: `<folder>/<opportunity-id>/opportunity-canvas.html` (`opportunity-canvas-v2.html`, … for versions)
     - Map sections 1–10 to the matching `{{SECTION_N}}` placeholders as `<li>` items; map the evidence gaps and facilitation notes to `{{EVIDENCE_GAPS}}` and `{{FACILITATION_NOTES}}`; fill the header placeholders from the frontmatter and canvas heading.
     - Render each evidence tag as a badge: `(source: "…")` → `<span class="tag source">source</span>` after the item text (the quotation stays in the text); `(assumption)` → `<span class="tag assumption">assumption</span>`; `(evidence needed: …)` → `<span class="tag gap">evidence needed</span>` with the detail kept in the text.
     - Escape `&`, `<`, `>` in all inserted text. Add no external fonts, scripts, or images. Leave no `{{…}}` placeholder; if a section has no items, insert `<li class="empty">Nothing captured yet</li>`.
@@ -154,14 +154,14 @@ Rules:
 ### File handling rules
 
 - Create `<folder>/<opportunity-id>/` and its parents if they do not exist.
-- Never overwrite an existing file. If `<opportunity-id>/<opportunity-id>-opportunity-canvas.md` exists, create the next available `-v2`, `-v3`, … and inform the user.
+- Never overwrite an existing file. If `<opportunity-id>/opportunity-canvas.md` exists, create the next available `opportunity-canvas-v2.md`, `-v3.md`, … (and the matching `.html`) and inform the user.
 - Save only the validated final deliverable — no internal reasoning, draft analysis, or chat commentary.
 - Start every output file with the template's YAML frontmatter, before all other content. Keep `phase: opportunity canvas`. Set `status` by these steps (the user's choice; the other RBI PDLC discovery artifacts only use `draft`):
   - `draft`: the first saved version of an opportunity canvas, regardless of gaps.
   - `review needed`: a later version (update mode) that still has open `(evidence needed: …)` items.
   - `completed`: a later version (update mode) with no open `(evidence needed: …)` items.
   No other status values. Status steps for the PRD created from the canvas (`draft` → `refined` → `superseded`) are separate and set by `start-prd` and later skills.
-- `<output-file-slug>`: the final saved filename without `.md`, kebab-case, version suffix retained. `<creation-date-YYYY-MM-DD>`: the date the file is generated.
+- `<output-file-slug>`: the unique canvas id, `<opportunity-id>-opportunity-canvas`, with the version suffix retained (`-v2`, …), so it stays unique across opportunities although the filename is only `opportunity-canvas`. `<creation-date-YYYY-MM-DD>`: the date the file is generated.
 - Use UTF-8 compatible Markdown.
 - Preserve all headings, evidence tags, gaps, and next steps present in the validated deliverable.
 - After saving, verify that each file (Markdown and HTML) exists and is not empty, and that the HTML contains no unreplaced `{{` placeholder.
