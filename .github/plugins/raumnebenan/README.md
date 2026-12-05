@@ -7,7 +7,9 @@ The raumnebenan plugin connects compatible agent clients to the product thinking
 - **MCP server**: `https://www.raumnebenan.de/mcp`, configured in [mcp.json](mcp.json).
 - **Knowledge tools**: Search and browse product thinking articles, retrieve article content, explore stories, and look up glossary definitions.
 
-This package contains no bundled skills or custom agents. Skill and agent blueprints are maintained separately in the [plugin template](../raumnebenan-template/README.md).
+- **Skills**: [opportunity-canvas](skills/opportunity-canvas/README.md) — generates an evidence-aware Opportunity Canvas for an existing product.
+
+This package contains no custom agents. Skill and agent blueprints are maintained separately in the [plugin template](../raumnebenan-template/README.md).
 
 ## Installation
 

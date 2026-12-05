@@ -5,6 +5,5 @@ node_modules
 *.vsix
 .env
 .env.local
-
-
-
+testrun/
+.rn-discovery/
