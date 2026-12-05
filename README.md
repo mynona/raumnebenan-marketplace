@@ -77,6 +77,7 @@ Add the following to your `claude_desktop_config.json`:
 - **Skills**:
   - `opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/opportunity-canvas/  README.md).
   - `stakeholder-map`: Generate an evidence-aware stakeholder map (power/interest matrix, impact radars, supporters and opponents, relationship network) for an application or service, saved to `.rn-stakeholder/<application-id>/`. See [its README](.github/plugins/raumnebenan/skills/stakeholder-map/README.md).
+  - `five-whys`: Reduce uncertainty about a problem, request, requirement or observation with the 5 Whys technique (wants vs. needs, causes vs. symptoms), saved as a Markdown table to `.rn-discovery/five-whys/<id>/`. See [its README](.github/plugins/raumnebenan/skills/five-whys/README.md).
 
 ---
 
@@ -93,6 +94,7 @@ Add the following to your `claude_desktop_config.json`:
 │       │   ├── plugin.json                  # Manifest (Agent Plugins v1.0.0)
 │       │   ├── mcp.json                     # MCP server config (https://www.raumnebenan.de/mcp)
 │       │   ├── skills/
+│       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/)
 │       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
 │       │   │   └── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   ├── README.md                    # Package documentation
