@@ -75,7 +75,8 @@ Add the following to your `claude_desktop_config.json`:
   - `list_glossary`: Access comprehensive definitions for product management & user research terms.
   - `list_categories` & `get_stories_by_category`: Browse the Product Thinking pillars (foundation, sense, focus, discover, deliver).
 - **Skills**:
-  - `opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/opportunity-canvas/README.md).
+  - `opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/opportunity-canvas/  README.md).
+  - `stakeholder-map`: Generate an evidence-aware stakeholder map (power/interest matrix, impact radars, supporters and opponents, relationship network) for an application or service, saved to `.rn-stakeholder/<application-id>/`. See [its README](.github/plugins/raumnebenan/skills/stakeholder-map/README.md).
 
 ---
 
@@ -89,10 +90,11 @@ Add the following to your `claude_desktop_config.json`:
 │   │   └── marketplace.json                 # Marketplace catalog
 │   └── plugins/
 │       ├── raumnebenan/                     # The published plugin package
-│       │   ├── plugin.json                  # Manifest (Agent Plugins v1.1.0)
+│       │   ├── plugin.json                  # Manifest (Agent Plugins v1.0.0)
 │       │   ├── mcp.json                     # MCP server config (https://www.raumnebenan.de/mcp)
 │       │   ├── skills/
-│       │   │   └── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
+│       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
+│       │   │   └── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   ├── README.md                    # Package documentation
 │       │   └── CHANGELOG.md                 # Version changelog
 │       └── raumnebenan-template/            # Offline blueprint reference for skills & agents

@@ -7,3 +7,4 @@ node_modules
 .env.local
 testrun/
 .rn-discovery/
+.rn-stakeholder/
