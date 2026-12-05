@@ -2,7 +2,7 @@
 
 All notable changes to the `raumnebenan` plugin will be documented in this file.
 
-## Unreleased
+## 1.0.1
 - Add `opportunity-canvas` skill with README, Markdown output template, and a printable HTML visualization.
 
 ## 1.0.0
