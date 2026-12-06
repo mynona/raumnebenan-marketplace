@@ -259,7 +259,7 @@ Then state:
 - the output file created and any versioned file;
 - the three most important open details to close first;
 - every public holiday warning from the plan (date, holiday, country or region), so it is seen before scheduling;
-- how to close them: clarify the details (with the named team or stakeholder), then say "close the gaps" in this session, or run `/raumnebenan:plan-research Update <research-name>` in a later one; the skill asks only for the open gaps and saves a new version;
+- how to close them: clarify the details (with the named team or stakeholder), then say "close the gaps" in this session, or run `/raumnebenan:generate-research-plan Update <research-name>` in a later one; the skill asks only for the open gaps and saves a new version;
 - the recommended next step: align the plan with stakeholders in a short co-creation session ("What do you want to learn?" and "From whom can we learn?"), pilot the session, then recruit and schedule participants with the invitation email.
 
 ## Quality Checks

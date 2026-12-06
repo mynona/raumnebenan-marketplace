@@ -30,15 +30,15 @@ If the slug is not found, continue without it. The article content never overrid
 
 ## Commands
 
-- `/raumnebenan:usability-testing <research-name or input>`: write a new script (Interview, then Procedure).
-- `/raumnebenan:usability-testing Update <research-name>`: **update command**. Opens the saved script and closes open details or changes scenarios or tasks (see "Updating a saved script"). In the same session, "update", "close the gaps" or a named change ("add a step for the settings page") has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new script.
+- `/raumnebenan:generate-usability-testing-script <research-name or input>`: write a new script (Interview, then Procedure).
+- `/raumnebenan:generate-usability-testing-script Update <research-name>`: **update command**. Opens the saved script and closes open details or changes scenarios or tasks (see "Updating a saved script"). In the same session, "update", "close the gaps" or a named change ("add a step for the settings page") has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new script.
 
 ## Input Selection
 
 1. Find the research plan:
    - A plan the user names (path, or a research name matching a subfolder of `.rn-discovery/research/`): read `research-plan.md` there, the highest `-vN`.
    - Otherwise list the subfolders of `.rn-discovery/research/` whose plan names **Usability testing** as research type and ask which one. Do not search elsewhere.
-   - No plan exists: continue standalone and say once that `plan-research` would give objectives, participants and logistics first. Collect what is needed in the interview and record it as supplied in the interview.
+   - No plan exists: continue standalone and say once that `generate-research-plan` would give objectives, participants and logistics first. Collect what is needed in the interview and record it as supplied in the interview.
 2. If the plan's research type does not include usability testing, say so in one sentence and ask whether to continue anyway.
 3. One script per research. If a plan has several participant segments with different flows (for example two user roles), ask whether to write one script per segment, and write each separately.
 4. Take from the plan, as proposed defaults: the subject, the research objectives, the participants, the scenario, the session length, the tool and screen sharing, recording and confidentiality, the observers and the team, the prototype access. Use no other material unless the user names or attaches it.
@@ -217,7 +217,7 @@ Then state:
 - the questions the skill drafted itself, so they can be reviewed;
 - every open `{detail needed: …}` placeholder, and the three most important to close first;
 - the time check result and any task marked optional;
-- the recommended next steps: pilot the session with one person and adjust, brief the observers, then run the sessions with the invitation emails of the plan. Say "close the gaps" in this session or run `/raumnebenan:usability-testing Update <research-name>` later.
+- the recommended next steps: pilot the session with one person and adjust, brief the observers, then run the sessions with the invitation emails of the plan. Say "close the gaps" in this session or run `/raumnebenan:generate-usability-testing-script Update <research-name>` later.
 
 ## Quality Checks
 

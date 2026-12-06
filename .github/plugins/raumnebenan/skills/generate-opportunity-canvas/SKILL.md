@@ -177,7 +177,7 @@ Then state:
 - the output files created (Markdown canvas and HTML visualization);
 - any versioned files created;
 - the three most important evidence gaps to close first;
-- how to close them: collect the evidence (with the named team or user research), then say "close the gaps" in this session, or run `/raumnebenan:opportunity-canvas Update <opportunity-name>` in a later one — the skill asks only for the open gaps and saves a new version;
+- how to close them: collect the evidence (with the named team or user research), then say "close the gaps" in this session, or run `/raumnebenan:generate-opportunity-canvas Update <opportunity-name>` in a later one — the skill asks only for the open gaps and saves a new version;
 - the recommended next step: run a short co-creation session (about 30 minutes) with business, team, and user research on the canvas, close the evidence gaps, then continue with detailed discovery (e.g. a product requirements document).
 
 ## Quality Checks

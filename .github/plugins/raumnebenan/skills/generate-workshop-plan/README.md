@@ -1,4 +1,4 @@
-# plan-workshop
+# generate-workshop-plan
 
 Helps a team **prepare a co-creation workshop** with a realistic schedule, based on the method at [raumnebenan.de/reader/workshop/plan-workshop](https://www.raumnebenan.de/reader/workshop/plan-workshop/), [prototype-workshop](https://www.raumnebenan.de/reader/workshop/prototype-workshop/), [workshop-checklist](https://www.raumnebenan.de/reader/workshop/workshop-checklist/) and [facilitate-workshop](https://www.raumnebenan.de/reader/workshop/facilitate-workshop/).
 
@@ -7,9 +7,9 @@ Most workshop plans fail on **timing**: start, closing, transitions and the shar
 ## Usage
 
 ```text
-/raumnebenan:plan-workshop For <workshop topic>: <what you want to achieve>.
-/raumnebenan:plan-workshop Use only <path/to/notes.md>.
-/raumnebenan:plan-workshop Update <workshop-name>   # update command: close gaps, add or reorder activities, change times, format or participants
+/raumnebenan:generate-workshop-plan For <workshop topic>: <what you want to achieve>.
+/raumnebenan:generate-workshop-plan Use only <path/to/notes.md>.
+/raumnebenan:generate-workshop-plan Update <workshop-name>   # update command: close gaps, add or reorder activities, change times, format or participants
 ```
 
 The skill first asks whether the workshop is **on-site or remote (online)**, then for the **title**, the **goal** ("How might we …?") and the **deliverables**, even if your request already mentions them. The format decides the start of the workshop and the checklist. It then interviews you about participants and format, your **activities in order** (what participants do, which result it produces, which earlier result it builds on), logistics, and what to cut if time runs short. Unanswered questions become explicit gaps instead of invented content.
@@ -51,7 +51,7 @@ Existing plans receive a new `-vN` revision, never an overwrite. The `status` is
 
 ## Updating a plan
 
-Plans change, so the skill has an **update command**: `/raumnebenan:plan-workshop Update <workshop-name>` (in the same session, "update", "close the gaps" or a named change such as "move lunch to 12:30" is enough). It opens the highest saved version, lists the open gaps and the current script warnings, and asks one question per open gap plus one optional field for anything else that should change. Then it:
+Plans change, so the skill has an **update command**: `/raumnebenan:generate-workshop-plan Update <workshop-name>` (in the same session, "update", "close the gaps" or a named change such as "move lunch to 12:30" is enough). It opens the highest saved version, lists the open gaps and the current script warnings, and asks one question per open gap plus one optional field for anything else that should change. Then it:
 
 - fills answered gaps and leaves unanswered ones open;
 - when activities, order, durations or times change, rebuilds the schedule: your own durations and unchanged blocks stay, clock times are recomputed, and flow and time-of-day rules are checked again;

@@ -45,4 +45,4 @@ Plus the **result** (root-cause or underlying-need assumption, and want and need
 
 ## Next step
 
-Check the result with the named evidence, then act on the root cause or need. For something concerning an existing product, continue with the `opportunity-canvas` skill.
+Check the result with the named evidence, then act on the root cause or need. For something concerning an existing product, continue with the `generate-opportunity-canvas` skill.

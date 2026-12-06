@@ -7,9 +7,9 @@ One interview collects the data for **every map variation** of the article, so a
 ## Usage
 
 ```text
-/raumnebenan:stakeholder-map For <application or service>: <purpose>.
-/raumnebenan:stakeholder-map Use only <path/to/notes.md>.
-/raumnebenan:stakeholder-map Update <application-name>   # close evidence gaps, add or change stakeholders
+/raumnebenan:generate-stakeholder-map For <application or service>: <purpose>.
+/raumnebenan:generate-stakeholder-map Use only <path/to/notes.md>.
+/raumnebenan:generate-stakeholder-map Update <application-name>   # close evidence gaps, add or change stakeholders
 ```
 
 The skill first asks for the **application or service** (it becomes the folder name) and its **purpose**, even if your request already mentions them. It then asks which **map variants** you want and tells you that the number of questions depends on that choice. After listing your stakeholders it only asks the rounds of the chosen variants: power and interest, impact of the project on stakeholders, impact of stakeholders on the project (including supporters and opponents), relationships. Every required question is asked; unanswered ones become explicit evidence gaps instead of invented content. When the `raumnebenan` MCP server is available, the skill reads the stakeholder-mapping article to stay faithful to the method.

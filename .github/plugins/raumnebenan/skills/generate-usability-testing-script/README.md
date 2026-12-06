@@ -9,13 +9,13 @@ The skill is generic: it uses only the names, screens, labels and links you give
 ## Usage
 
 ```text
-/raumnebenan:usability-testing <research-name>
-/raumnebenan:usability-testing Update <research-name>   # close open details or change scenarios of a saved script
+/raumnebenan:generate-usability-testing-script <research-name>
+/raumnebenan:generate-usability-testing-script Update <research-name>   # close open details or change scenarios of a saved script
 ```
 
 Usability testing needs something **interactive** that can be presented to participants and that they can act on: a mockup, a clickable or coded prototype, a test environment or the live product. Static pictures are not enough. The first question is always whether a mockup was prepared. With a mockup (or live product, or test environment) the skill opens it, reads the screens, labels and clickable elements, and writes the script itself; it never submits forms or types credentials. Without one, you give it the scenarios and tasks and the script marks the mockup as still open.
 
-With a plan from `plan-research` the skill reads objectives, participants, session length, tool and team as defaults. Without a plan it asks for what it needs.
+With a plan from `generate-research-plan` the skill reads objectives, participants, session length, tool and team as defaults. Without a plan it asks for what it needs.
 
 ## Interview rounds
 

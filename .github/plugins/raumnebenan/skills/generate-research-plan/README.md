@@ -1,4 +1,4 @@
-# plan-research
+# generate-research-plan
 
 Helps a team **plan a user research project**, starting from **what the team wants to learn**, based on the method at [raumnebenan.de/reader/research-methods/research-preparation](https://www.raumnebenan.de/reader/research-methods/research-preparation/) and the scheduling emails at [research-templates](https://www.raumnebenan.de/reader/research-methods/research-templates/).
 
@@ -7,9 +7,9 @@ The research plan is the main **alignment tool** within the research team and wi
 ## Usage
 
 ```text
-/raumnebenan:plan-research For <product or topic>: <what we want to learn>.
-/raumnebenan:plan-research Use only <path/to/notes.md>.
-/raumnebenan:plan-research Update <research-name>   # close open details of a saved plan (name optional in the same session)
+/raumnebenan:generate-research-plan For <product or topic>: <what we want to learn>.
+/raumnebenan:generate-research-plan Use only <path/to/notes.md>.
+/raumnebenan:generate-research-plan Update <research-name>   # close open details of a saved plan (name optional in the same session)
 ```
 
 The skill first asks which **feature, product or service** the research is about, then **what you want to learn**, even if your request already mentions it. This is the most important step: the skill challenges vague, solution-shaped, leading or reasonless learning targets until they are sharp. It derives the research objectives from them, asks **from whom you can learn**, and only then **proposes the kind of research** from your objectives and participants. Everything after that follows the objective: participants, timeline, logistics, team, and the wording of the emails. The plan is **high level**: the research type is only selected; scripts, tasks and questions belong to the method itself (dedicated skills per research type will follow). Unanswered questions become explicit gaps instead of invented content.

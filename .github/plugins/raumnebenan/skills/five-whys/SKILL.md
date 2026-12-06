@@ -174,7 +174,7 @@ Then show the table, and state:
 - the result (root-cause or underlying-need assumption), and the want and need side by side for a request;
 - the number of "Why?" questions asked and why the chain ended (the user stopped, a need, constraint, or actionable cause was reached, the answer was unknown, or the chain looped), and the "Bias watch" entries, if any;
 - the other causes or needs to explore, if any, and that they can be explored by running the skill again;
-- the recommended next step: check the result with the named evidence, ideally with a second person who may answer differently (the whole chain is a set of assumptions until verified), and only then act. If the starting point concerns an existing product, a follow-up can be an Opportunity Canvas (`/raumnebenan:opportunity-canvas`).
+- the recommended next step: check the result with the named evidence, ideally with a second person who may answer differently (the whole chain is a set of assumptions until verified), and only then act. If the starting point concerns an existing product, a follow-up can be an Opportunity Canvas (`/raumnebenan:generate-opportunity-canvas`).
 
 ## Quality Checks
 

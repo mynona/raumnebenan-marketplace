@@ -7,10 +7,10 @@ Use it for a first analysis of an opportunity — before an agile team starts de
 ## Usage
 
 ```text
-/raumnebenan:opportunity-canvas For <existing product>: <discovered problem in the users' words>.
-/raumnebenan:opportunity-canvas Use only <path/to/notes.md>.
-/raumnebenan:opportunity-canvas Create canvases from the opportunities below: <paste problem statements, ticket text or research notes>
-/raumnebenan:opportunity-canvas Update <opportunity-name>   # close evidence gaps of a saved canvas (name optional in the same session)
+/raumnebenan:generate-opportunity-canvas For <existing product>: <discovered problem in the users' words>.
+/raumnebenan:generate-opportunity-canvas Use only <path/to/notes.md>.
+/raumnebenan:generate-opportunity-canvas Create canvases from the opportunities below: <paste problem statements, ticket text or research notes>
+/raumnebenan:generate-opportunity-canvas Update <opportunity-name>   # close evidence gaps of a saved canvas (name optional in the same session)
 ```
 
 The skill first asks you for the **product or service** the opportunity should be explored for, a short **opportunity name** (it becomes the folder name), and the **discovered problem**, even if your request already mentions them (they are offered as defaults). It then interviews you with the ten canvas questions (the guiding questions of the original canvas, in three rounds: status quo, what do we need to learn, how do we measure success). Every question is asked; unanswered ones become explicit evidence gaps instead of invented content. When the `raumnebenan` MCP server is available, the skill reads the opportunity canvas, how-might-we, outcome-metrics and objectives-and-key-results articles to stay faithful to the method.

@@ -130,7 +130,7 @@ Then state:
 - the output files created (Markdown map and HTML visualization) and any versioned files;
 - the number of stakeholders, and which views have stakeholders still not placed;
 - the three most important evidence gaps to close first;
-- how to close them: collect the evidence (with the named team or user research), then say "close the gaps" in this session, or run `/raumnebenan:stakeholder-map Update <application-name>` later;
+- how to close them: collect the evidence (with the named team or user research), then say "close the gaps" in this session, or run `/raumnebenan:generate-stakeholder-map Update <application-name>` later;
 - the recommended next step: walk through the map with the core team (about 30 minutes), challenge the assumed power, interest and stances, and plan the engagement for each quadrant.
 
 ## Quality Checks

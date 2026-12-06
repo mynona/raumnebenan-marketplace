@@ -16,8 +16,8 @@ Turn each workshop idea into one realistic workshop plan (method of raumnebenan.
 
 ## Commands
 
-- `/raumnebenan:plan-workshop <topic or input>`: plan a new workshop (Interview, then Procedure).
-- `/raumnebenan:plan-workshop Update <workshop-name>`: **update command**. Opens the saved plan and changes it (see "Updating a saved plan"). In the same session, "update", "refine", "close the gaps" or a named change ("move lunch to 12:30", "add a prototyping activity") has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new plan.
+- `/raumnebenan:generate-workshop-plan <topic or input>`: plan a new workshop (Interview, then Procedure).
+- `/raumnebenan:generate-workshop-plan Update <workshop-name>`: **update command**. Opens the saved plan and changes it (see "Updating a saved plan"). In the same session, "update", "refine", "close the gaps" or a named change ("move lunch to 12:30", "add a prototyping activity") has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new plan.
 
 ## Knowledge Source
 
@@ -181,7 +181,7 @@ Then state:
 - the schedule in one line (e.g. "10:00–15:10: 25 min start, 180 min work, 80 min breaks, 10 min closing, 15 min buffer");
 - the time-of-day recommendations that applied (late start, lunch at noon, tired late afternoon, public holiday before, on or after the workshop day) and any script warnings that remain;
 - the three most important gaps to close first, including flow gaps;
-- how to close them: run `/raumnebenan:plan-workshop Update <workshop-name>` (or say "close the gaps" or name the change in the same session); the skill asks only for the open gaps and changes, and saves a new version;
+- how to close them: run `/raumnebenan:generate-workshop-plan Update <workshop-name>` (or say "close the gaps" or name the change in the same session); the skill asks only for the open gaps and changes, and saves a new version;
 - the recommended next step: prototype the schedule on Post-its with a second person, collect feedback and iterate, then prepare with the checklist.
 
 ## Quality Checks

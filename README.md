@@ -75,15 +75,46 @@ Add the following to your `claude_desktop_config.json`:
   - `list_glossary`: Access comprehensive definitions for product management & user research terms.
   - `list_categories` & `get_stories_by_category`: Browse the Product Thinking pillars (foundation, sense, focus, discover, deliver).
 - **Skills**:
-  - `opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/opportunity-canvas/  README.md).
-  - `stakeholder-map`: Generate an evidence-aware stakeholder map (power/interest matrix, impact radars, supporters and opponents, relationship network) for an application or service, saved to `.rn-stakeholder/<application-id>/`. See [its README](.github/plugins/raumnebenan/skills/stakeholder-map/README.md).
+  - `generate-opportunity-canvas`: Generate an evidence-aware Opportunity Canvas for an existing product, saved to `.rn-discovery/opportunities/<opportunity-id>/`. See [its README](.github/plugins/raumnebenan/skills/generate-opportunity-canvas/README.md).
+  - `generate-stakeholder-map`: Generate an evidence-aware stakeholder map (power/interest matrix, impact radars, supporters and opponents, relationship network) for an application or service, saved to `.rn-stakeholder/<application-id>/`. See [its README](.github/plugins/raumnebenan/skills/generate-stakeholder-map/README.md).
   - `five-whys`: Reduce uncertainty about a problem, request, requirement or observation with the 5 Whys technique (wants vs. needs, causes vs. symptoms), saved as a Markdown table to `.rn-discovery/five-whys/<id>/`. See [its README](.github/plugins/raumnebenan/skills/five-whys/README.md).
   - `create-okrs`: Turn an objective into measurable Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps, saved as a Markdown table to `.rn-discovery/okrs/<objective-id>/`. See [its README](.github/plugins/raumnebenan/skills/create-okrs/README.md).
-  - `plan-workshop`: Plan a co-creation workshop (on-site or remote) with a realistic, evidence-based schedule, activities that build on each other, a preparation checklist and facilitation tips, saved as Markdown plus a time-axis HTML visualization to `.rn-workshops/<workshop-id>/`. See [its README](.github/plugins/raumnebenan/skills/plan-workshop/README.md).
-  - `plan-research`: Plan a user research project starting from what you want to learn: research objectives, a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, stakeholders, timeline, logistics, confidentiality, risks and team, plus invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change, saved as a Markdown plan to `.rn-discovery/research/<research-id>/`. See [its README](.github/plugins/raumnebenan/skills/plan-research/README.md).
-  - `usability-testing`: Turn a usability testing research plan into an executable research script that follows the flow of the application: one table per scenario with its tasks and mindset questions (expectation, usage, understanding, value), greetings, expectation management, confidentiality, warming-up question, prototype briefing, closing and the instructions for the interviewer, saved as Markdown to `.rn-discovery/research/<research-id>/research-script.md`. See [its README](.github/plugins/raumnebenan/skills/usability-testing/README.md).
+  - `generate-workshop-plan`: Plan a co-creation workshop (on-site or remote) with a realistic, evidence-based schedule, activities that build on each other, a preparation checklist and facilitation tips, saved as Markdown plus a time-axis HTML visualization to `.rn-workshops/<workshop-id>/`. See [its README](.github/plugins/raumnebenan/skills/generate-workshop-plan/README.md).
+  - `generate-research-plan`: Plan a user research project starting from what you want to learn: research objectives, a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, stakeholders, timeline, logistics, confidentiality, risks and team, plus invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change, saved as a Markdown plan to `.rn-discovery/research/<research-id>/`. The research type is asked in round 3, unless a workflow presets it. See [its README](.github/plugins/raumnebenan/skills/generate-research-plan/README.md).
+  - `generate-usability-testing-script`: Turn a usability testing research plan into an executable research script that follows the flow of the application: one table per scenario with its tasks and mindset questions (expectation, usage, understanding, value), greetings, expectation management, confidentiality, warming-up question, prototype briefing, closing and the instructions for the interviewer, saved as Markdown to `.rn-discovery/research/<research-id>/research-script.md`. Tasks are business jobs in the participant's words, never instructions about the interface. See [its README](.github/plugins/raumnebenan/skills/generate-usability-testing-script/README.md).
+- **Start commands and workflows** (plugin only): `/raumnebenan:start-research` and one `wf-*` workflow per research type. See [Start Commands & Workflows](#-start-commands--workflows).
 
 ---
+
+## 🧭 Start Commands & Workflows
+
+Skills are atomic and work on their own, also through the MCP server. On top of them the plugin offers two guided layers. They are plugin only, because they dispatch subagents and call sibling skills by plugin name, so they need an agent client that can run subagents. They add no capability of their own.
+
+| Layer | Naming | What it does |
+|---|---|---|
+| **Start command** | `/raumnebenan:start-<area>` | Asks one question and routes you to the matching workflow. If your message already says what you want, it routes without asking. |
+| **Workflow** | `wf-<name>` | Chains atomic skills in a fixed order, each step in its own subagent, and stops at a defined result or decision gate. |
+| **Skill** | `generate-<artifact>` and others | Does one job and can be run directly. |
+
+### Start commands
+
+| Start command | Area | Routes to |
+|---|---|---|
+| `/raumnebenan:start-research` | Research execution | the research workflows below |
+
+### Workflows
+
+| Workflow | Area | Runs | Result |
+|---|---|---|---|
+| `wf-usability-research` | Research | `generate-research-plan` (skipped if a plan exists), then `generate-usability-testing-script` | research plan and research script |
+| `wf-discovery-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-friends-family-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-persona-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-shadowing` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-diary-study` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-survey` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+
+More start commands and workflows will be added per area. To add one, create `skills/start-<area>/` or `skills/wf-<name>/` with a `SKILL.md`, then add a row to the tables above and an entry to the [CHANGELOG](.github/plugins/raumnebenan/CHANGELOG.md).
 
 ## 🛠 Repository Structure
 
@@ -100,11 +131,13 @@ Add the following to your `claude_desktop_config.json`:
 │       │   ├── skills/
 │       │   │   ├── create-okrs/             # Create OKRs skill (SKILL.md, README.md, templates/)
 │       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/, resources/)
-│       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
-│       │   │   ├── plan-research/           # Plan Research skill (SKILL.md, README.md, templates/, resources/)
-│       │   │   ├── plan-workshop/           # Plan Workshop skill (SKILL.md, README.md, templates/, resources/, scripts/)
-│       │   │   ├── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
-│       │   │   └── usability-testing/       # Usability Testing skill (SKILL.md, README.md, templates/, resources/)
+│       │   │   ├── generate-opportunity-canvas/        # Opportunity Canvas skill (SKILL.md, README.md, templates/)
+│       │   │   ├── generate-research-plan/             # Research plan skill (SKILL.md, README.md, templates/, resources/)
+│       │   │   ├── generate-stakeholder-map/           # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
+│       │   │   ├── generate-usability-testing-script/  # Usability testing script skill (SKILL.md, README.md, templates/, resources/)
+│       │   │   ├── generate-workshop-plan/             # Workshop plan skill (SKILL.md, README.md, templates/, resources/, scripts/)
+│       │   │   ├── start-research/                     # Entry point that routes to a research workflow
+│       │   │   └── wf-*/                               # One workflow per research type (usability, discovery, F&F, persona, shadowing, diary, survey)
 │       │   ├── README.md                    # Package documentation
 │       │   └── CHANGELOG.md                 # Version changelog
 │       └── raumnebenan-template/            # Offline blueprint reference for skills & agents
