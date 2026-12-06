@@ -1,5 +1,5 @@
 ---
-name: opportunity-canvas
+name: generate-opportunity-canvas
 description: Generate one complete Opportunity Canvas per discovered opportunity for an already existing product, following the raumnebenan.de method (status quo, what do we need to learn, how do we measure success). Use when a team has discovered a problem or opportunity and needs a fast, evidence-aware first shared understanding before detailed discovery — with explicit evidence gaps, assumptions kept as assumptions, and an objective with two key results as outcome metrics.
 compatibility: "GitHub Copilot Chat & Claude"
 tags:

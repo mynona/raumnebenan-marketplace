@@ -14,6 +14,7 @@ The raumnebenan plugin connects compatible agent clients to the product thinking
   - [create-okrs](skills/create-okrs/README.md) — turns an objective into Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps.
   - [plan-workshop](skills/plan-workshop/README.md) — plans a co-creation workshop (on-site or remote) with a realistic schedule, activities that build on each other, a preparation checklist and facilitation tips.
   - [plan-research](skills/plan-research/README.md) — plans a user research project starting from what you want to learn, with a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, timeline, risks, team and invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change.
+  - [usability-testing](skills/usability-testing/README.md) — turns a usability testing plan into an executable research script that follows the flow of the application: one table per scenario with its tasks and mindset questions, plus the instructions for the interviewer.
 
 This package contains no custom agents. Skill and agent blueprints are maintained separately in the [plugin template](../raumnebenan-template/README.md).
 

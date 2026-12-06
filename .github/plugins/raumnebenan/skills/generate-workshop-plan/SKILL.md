@@ -1,5 +1,5 @@
 ---
-name: plan-workshop
+name: generate-workshop-plan
 description: Plan a co-creation workshop with a realistic, evidence-based schedule, and update a saved plan later. Use when a team must prepare a workshop and needs help with timing (start, closing, breaks, buffers), with activities that build on each other, and with preparation. The user provides goal, deliverables and activities; the skill proposes durations from real workshop plans, checks that each result feeds the next activity, and delivers a Markdown plan with a schedule table, a visual time-axis HTML, a preparation checklist for on-site or remote, and facilitation tips. Run `Update <workshop-name>` to close open gaps, add or reorder activities, or change times, format or participants; it saves a new version.
 compatibility: "GitHub Copilot Chat & Claude"
 tags:

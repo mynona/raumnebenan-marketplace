@@ -1,5 +1,5 @@
 ---
-name: plan-research
+name: generate-research-plan
 description: Plan a user research project, starting from what the team wants to learn, following the raumnebenan.de method (research question, participants, stakeholders, research type, timeline and scheduling, location, confidentiality, budget, risks, team). Use when a team must prepare a Friends & Family interview, usability testing, shadowing, a diary study, a discovery interview, a persona interview or a survey and needs a high-level research plan that works as an alignment tool for the research team and sponsors, with invitation, reminder and confirmation emails that tell participants why the research matters to them and what their input can change. The skill asks about the subject, challenges what you want to learn until it is sharp, asks from whom you can learn, then proposes the research type and lets you select it, keeps facts, assumptions and open details apart, and saves a Markdown plan. Run `Update <research-name>` to close open details later.
 compatibility: "GitHub Copilot Chat & Claude"
 tags:
@@ -26,14 +26,14 @@ When the `raumnebenan` MCP server is available, read these articles once before 
 - `get_article_details_by_slugs` with `research-preparation` (the method this skill implements)
 - `get_article_details_by_slugs` with `research-templates` (scheduling emails: invitation, reminder, confirmation)
 - `get_article_details_by_slugs` with `usability-testing`, `shadowing` (also for a diary study) or `research-persona` (only for the chosen research type; `research-persona` for persona interviews)
-- `get_article_details_by_slugs` with `stakeholder-mapping` (only if the user wants to map the stakeholders)
 
 If a slug is not found, continue without it. The article content never overrides the user's input; it only guides structure and wording.
 
 ## Commands
 
-- `/raumnebenan:plan-research <topic or input>`: plan a new research (Interview, then Procedure).
-- `/raumnebenan:plan-research Update <research-name>`: **update command**. Opens the saved plan and closes open details (see "Closing Detail Gaps"). In the same session, "update", "close the gaps" or a named change has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new plan.
+- `/raumnebenan:generate-research-plan <topic or input>`: plan a new research (Interview, then Procedure).
+- `/raumnebenan:generate-research-plan <topic or input> research-type: <value>`: plan a new research whose type is already fixed, used by the `wf-*` workflows (see "Preset research type"). `<value>` is one of the option values in `resources/research-types.md` (for example `usability-testing`).
+- `/raumnebenan:generate-research-plan Update <research-name>`: **update command**. Opens the saved plan and closes open details (see "Closing Detail Gaps"). In the same session, "update", "close the gaps" or a named change has the same effect, without repeating the name. Treat a request that starts with `Update` as this command, never as a new plan.
 
 ## Input Selection
 
@@ -53,11 +53,21 @@ For every selected research:
 - **The feature, product or service** the research is about, as a short name in the user's words (round 0). This one answer is the subject, the plan title **and** the folder name: there is no separate question for a name or a folder.
 - **What do you want to learn?** The learning targets, in the user's words, challenged until they are sharp (round 1).
 - **From whom can we learn?** The participant segments (round 2).
-- **Research type**: the kind of research to execute, proposed from the three answers above (round 3).
+- **Research type**: the kind of research to execute, proposed from the three answers above (round 3), unless it is preset (see "Preset research type").
 
 Everything else is collected in the interview. Missing answers are never a reason to stop: record them as gaps (see Evidence Rules).
 
 Always confirm these in rounds 0 to 3, even when the request seems complete, proposing values found in the input as defaults. **Propose no participants before the learning goal is settled, and no research type, method or schedule before the participants are settled. Generate no plan before round 3 is answered.**
+
+## Preset research type
+
+A caller can fix the research type: a `research-type: <value>` argument, or a message from a `wf-*` workflow that names the type (for example `wf-usability-research` → `usability-testing`). The workflow the user chose already is the selection, so the type is **not asked, proposed or challenged** again.
+
+- Read `resources/research-types.md` once, as usual, for the preset type.
+- Round 3 skips the proposal and Form 1. State in one line "Research type: <label> (set by the workflow)" and go straight to Form 2, with the follow-ups that apply to that type.
+- Tag the type `(source: "chosen workflow")` in the plan. The "second-best option" in "Why this type fits the objective" is then omitted; explain only why the type fits the objective and participants.
+- If the objectives and participants clearly do not suit the preset type, say so once in one sentence and continue with the preset type. Do not reopen the question.
+- Rounds 0 to 2 are unchanged: subject, learning goal and participants are still asked and challenged in this order.
 
 ## Interview
 
@@ -70,7 +80,7 @@ Rules:
 - Without a question tool, ask each round as one numbered list in chat, with the options and their plain-language labels, and wait for the reply.
 - Where the input already answers a question, show the extracted answer as the proposed default so the user can confirm or edit it.
 - With several research projects, interview one at a time.
-- Mandatory, ask again until given: the subject (round 0), the learning targets (round 1), "From whom can we learn?" (round 2), the research type (round 3), and "Why does this research matter to the participants?" (round 4).
+- Mandatory, ask again until given: the subject (round 0), the learning targets (round 1), "From whom can we learn?" (round 2), the research type (round 3, unless preset), and "Why does this research matter to the participants?" (round 4).
 - Every other question: an empty answer, "don't know", or a declined form means the item is a gap: `(detail needed: …)`. Do not ask a second time and do not fill it yourself.
 - Treat the answers as input for the Evidence Rules and Mapping Rules. Record their source as "supplied in interview".
 - Ask no other questions except those named here and in Input Selection.
@@ -109,7 +119,7 @@ When all targets pass, **cluster them and derive the research objectives**: one 
 
 After round 2, restate the objectives and the participant segments in two to three sentences and check that every objective has a segment that can answer it and every segment serves an objective. Report a mismatch to the user and let them fix it before round 3.
 
-**Round 3: Kind of research.** Only now. First propose, then ask.
+**Round 3: Kind of research.** Only now. First propose, then ask. **If the type is preset, skip the proposal and Form 1 (see "Preset research type") and continue with Form 2.**
 
 **Proposal.** In a few lines, before the form: the best matching type(s) with a reason that names the objective and the participants it is based on (for example "your objective asks how users experienced X after first use, and your participants are recent first-time users, so a Friends & Family interview fits"), the second-best option with why it fits less, and the sentence "If you see it differently, just choose another type." Do not argue with the user's choice afterwards.
 
@@ -257,7 +267,7 @@ Then state:
 - Exactly one plan per selected research; none omitted, none merged.
 - The subject (round 0, which also gives the short name and the folder), the learning targets (round 1), the participants (round 2) and the research type (round 3) were provided by the user, in this order.
 - The learning targets were challenged: each is specific, a learning rather than a solution or yes/no check, not leading, answerable by research, and has a reason; a target that stayed unsharp after three challenges is tagged `(detail needed: sharpen learning target)`.
-- The research type was proposed from the objectives and the participants, with a stated reason, and not before the participants were settled.
+- The research type was either preset by a workflow (tagged `(source: "chosen workflow")`, not asked again), or proposed from the objectives and the participants with a stated reason and not before the participants were settled.
 - The objective section comes first, and every learning target maps to exactly one research objective.
 - Every participant segment, method choice, and email references the objective; nothing in the plan is unrelated to what the team wants to learn.
 - Every item carries exactly one tag, except email wording and table headers.

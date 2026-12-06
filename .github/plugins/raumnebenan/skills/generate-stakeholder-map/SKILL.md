@@ -1,5 +1,5 @@
 ---
-name: stakeholder-map
+name: generate-stakeholder-map
 description: Create a stakeholder map for an application or service, following the raumnebenan.de method (power/interest matrix, impact radar, positive/negative impact zones, supporters and opponents, relationship network). Use when a team needs to identify and understand who has a stake in or is impacted by an application, service or initiative — with evidence-aware stakeholder data, explicit gaps, and a printable visualization of every map variation drawn from one interview.
 compatibility: "GitHub Copilot Chat & Claude"
 tags:
