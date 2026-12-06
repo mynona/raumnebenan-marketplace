@@ -13,6 +13,7 @@ The raumnebenan plugin connects compatible agent clients to the product thinking
   - [five-whys](skills/five-whys/README.md) — reduces uncertainty with the 5 Whys technique: separates wants from needs and causes from symptoms, and ends with a table of the questions and answers.
   - [create-okrs](skills/create-okrs/README.md) — turns an objective into Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps.
   - [plan-workshop](skills/plan-workshop/README.md) — plans a co-creation workshop (on-site or remote) with a realistic schedule, activities that build on each other, a preparation checklist and facilitation tips.
+  - [plan-research](skills/plan-research/README.md) — plans a user research project starting from what you want to learn, with a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, timeline, risks, team and invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change.
 
 This package contains no custom agents. Skill and agent blueprints are maintained separately in the [plugin template](../raumnebenan-template/README.md).
 

@@ -80,6 +80,7 @@ Add the following to your `claude_desktop_config.json`:
   - `five-whys`: Reduce uncertainty about a problem, request, requirement or observation with the 5 Whys technique (wants vs. needs, causes vs. symptoms), saved as a Markdown table to `.rn-discovery/five-whys/<id>/`. See [its README](.github/plugins/raumnebenan/skills/five-whys/README.md).
   - `create-okrs`: Turn an objective into measurable Objectives and Key Results (OKRs) with baselines, targets and explicit data gaps, saved as a Markdown table to `.rn-discovery/okrs/<objective-id>/`. See [its README](.github/plugins/raumnebenan/skills/create-okrs/README.md).
   - `plan-workshop`: Plan a co-creation workshop (on-site or remote) with a realistic, evidence-based schedule, activities that build on each other, a preparation checklist and facilitation tips, saved as Markdown plus a time-axis HTML visualization to `.rn-workshops/<workshop-id>/`. See [its README](.github/plugins/raumnebenan/skills/plan-workshop/README.md).
+  - `plan-research`: Plan a user research project starting from what you want to learn: research objectives, a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, stakeholders, timeline, logistics, confidentiality, risks and team, plus invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change, saved as a Markdown plan to `.rn-discovery/research/<research-id>/`. See [its README](.github/plugins/raumnebenan/skills/plan-research/README.md).
 
 ---
 
@@ -99,6 +100,7 @@ Add the following to your `claude_desktop_config.json`:
 │       │   │   ├── create-okrs/             # Create OKRs skill (SKILL.md, README.md, templates/)
 │       │   │   ├── five-whys/               # Five Whys skill (SKILL.md, README.md, templates/, resources/)
 │       │   │   ├── opportunity-canvas/      # Opportunity Canvas skill (SKILL.md, README.md, templates/)
+│       │   │   ├── plan-research/           # Plan Research skill (SKILL.md, README.md, templates/, resources/)
 │       │   │   ├── plan-workshop/           # Plan Workshop skill (SKILL.md, README.md, templates/, resources/, scripts/)
 │       │   │   └── stakeholder-map/         # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   ├── README.md                    # Package documentation
