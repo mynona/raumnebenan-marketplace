@@ -36,7 +36,7 @@ Plus **Evidence gaps and open questions** and short **Facilitation notes**.
 
 ## Output
 
-One canvas per opportunity, saved to `.rn-discovery/opportunities/<opportunity-id>/opportunity-canvas.md` in the workspace root (or in a folder you name). `.rn-discovery/` is the shared root for all raumnebenan discovery skills; each opportunity gets its own subfolder, so later artifacts of the same opportunity can live next to its canvas. Template: `templates/opportunity-canvas.md`.
+One canvas per opportunity, saved to `.rn/discovery/opportunities/<opportunity-id>/opportunity-canvas.md` in the workspace root (or in a folder you name). `.rn/discovery/` is the shared root for all raumnebenan discovery skills; each opportunity gets its own subfolder, so later artifacts of the same opportunity can live next to its canvas. Template: `templates/opportunity-canvas.md`.
 
 A self-contained, printable HTML visualization is rendered next to it for humans — `opportunity-canvas.html` (template: `templates/opportunity-canvas.html`). It is generated from the saved Markdown, so the Markdown stays the source of truth; open it in any browser or print it to PDF.
 

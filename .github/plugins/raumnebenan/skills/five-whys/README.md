@@ -25,7 +25,7 @@ The skill first confirms **what was raised**, its **type** (problem, request, re
 
 ## Output
 
-One chain per starting point, saved to `.rn-discovery/five-whys/<id>/five-whys.md` in the workspace root (or in a folder you name). The ID is the kebab-case form of the name. Existing files receive a new `-vN` revision, never an overwrite. Template: `templates/five-whys.md`; bias reference for the facilitator: `resources/cognitive-biases.md`. There is no visualization.
+One chain per starting point, saved to `.rn/discovery/five-whys/<id>/five-whys.md` in the workspace root (or in a folder you name). The ID is the kebab-case form of the name. Existing files receive a new `-vN` revision, never an overwrite. Template: `templates/five-whys.md`; bias reference for the facilitator: `resources/cognitive-biases.md`. There is no visualization.
 
 | # | Question | Answer | Kind | Evidence |
 |---|---|---|---|---|

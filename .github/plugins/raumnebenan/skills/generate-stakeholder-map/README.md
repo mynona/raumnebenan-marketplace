@@ -36,7 +36,7 @@ Only the views of the chosen variants are asked for and drawn. The power/interes
 
 ## Output
 
-Saved to `.rn-stakeholder/<application-id>/` in the workspace root (or a folder you name):
+Saved to `.rn/stakeholder/<application-id>/` in the workspace root (or a folder you name):
 
 - `stakeholder-map.md`: the source of truth (template: `templates/stakeholder-map.md`)
 - `stakeholder-map.html`: a self-contained, printable visualization with inline SVG, rendered by `node scripts/render-stakeholder-map.mjs <map.md> <map.html>` (needs Node.js; template: `templates/stakeholder-map.html`)

@@ -42,7 +42,7 @@ The HTML visualization draws a time-axis diagram like the ones in the articles f
 
 ## Output
 
-Saved to `.rn-workshops/<workshop-id>/` in the workspace root (or a folder you name):
+Saved to `.rn/workshops/<workshop-id>/` in the workspace root (or a folder you name):
 
 - `plan-workshop.md`: the source of truth (template: [templates/plan-workshop.md](templates/plan-workshop.md))
 - `plan-workshop.html`: a self-contained, printable visualization, rendered by `node scripts/render-workshop-plan.mjs <plan.md> <plan.html>` (needs Node.js; template: [templates/plan-workshop.html](templates/plan-workshop.html)). The script also prints warnings, e.g. times that do not connect, blocks over 90 min, a missing closing or buffer, a start before 10:00, no lunch at noon, work after 15:30.

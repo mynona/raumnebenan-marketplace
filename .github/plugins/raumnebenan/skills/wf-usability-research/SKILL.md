@@ -23,8 +23,8 @@ wf-usability-research — plan
   1  generate-research-plan        subagent   → research-plan.md         (skipped if plan exists)
   2  generate-usability-testing-script  subagent   → research-script.md     generates script from plan
 
-ℹ Each step runs in its own subagent, so this session keeps only their summaries —
-  but summaries and your answers still add up here. Use a large context
+ℹ Each step runs in its own subagent. If a step needs your answer, this workflow asks you
+  in the main chat and resumes it with your answer and the details already collected. Use a large context
   window, or run the skills one by one in fresh chats instead:
   /raumnebenan:generate-research-plan → generate-usability-testing-script
 ```
@@ -37,7 +37,7 @@ the yield protocol are only in that file and are not restated here.**
 
 ## Step 0 — Check for a research plan
 
-Look for a `.rn-discovery/research/*/research-plan.md` with `research-type: usability-testing`,
+Look for a `.rn/discovery/research/*/research-plan.md` with `research-type: usability-testing`,
 or a path the user gave. If the user gave a path, or exactly one plan exists, skip Step 1 and
 start at Step 2 with it.
 
@@ -47,14 +47,14 @@ If no plan exists or several exist, ask the user which one to use.
 
 Dispatch it with `research-type: usability-testing` so it does not ask for the research type again. The user provides the research topic and details.
 
-Expect back: a research plan at `.rn-discovery/research/<research-id>/research-plan.md` with
+Expect back: a research plan at `.rn/discovery/research/<research-id>/research-plan.md` with
 `research-type: usability-testing`.
 
 ## Step 2 — generate-usability-testing-script · dispatched
 
 Dispatch it. Pass the research plan path from Step 1.
 
-Expect back: a research script at `.rn-discovery/research/<research-id>/research-script.md`.
+Expect back: a research script at `.rn/discovery/research/<research-id>/research-script.md`.
 
 ## Done
 

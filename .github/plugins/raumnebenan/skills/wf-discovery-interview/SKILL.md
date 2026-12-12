@@ -23,7 +23,7 @@ not resolved. Then continue with the rest of this skill without waiting for a go
 wf-discovery-interview — plan
   1  generate-research-plan        subagent   → research-plan.md         (skipped if plan exists)
 
-ℹ The research is planned in its own subagent, so this session keeps only its summary.
+ℹ If the research-plan step needs your answer, this workflow asks you in the main chat and resumes it with your answer and the interview details already collected.
   Or run the skill directly in a fresh chat instead:
   /raumnebenan:generate-research-plan
 ```
@@ -36,14 +36,14 @@ the yield protocol are only in that file and are not restated here.**
 
 ## Step 0 — Check for a research plan
 
-Look for a `.rn-discovery/research/*/research-plan.md` with `research-type: discovery-interview`,
+Look for a `.rn/discovery/research/*/research-plan.md` with `research-type: discovery-interview`,
 or a path the user gave. If one exists, report its path under Done and stop; there is nothing else to run.
 
 ## Step 1 — generate-research-plan · dispatched
 
 Dispatch it if no plan exists, with `research-type: discovery-interview` so it does not ask for the research type again. The user provides the research topic and details.
 
-Expect back: a research plan at `.rn-discovery/research/<research-id>/research-plan.md` with
+Expect back: a research plan at `.rn/discovery/research/<research-id>/research-plan.md` with
 `research-type: discovery-interview`.
 
 ## Done

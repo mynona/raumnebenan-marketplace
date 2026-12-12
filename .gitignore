@@ -6,6 +6,4 @@ node_modules
 .env
 .env.local
 testrun/
-.rn-discovery/
-.rn-stakeholder/
-.rn-workshops/
+.rn/

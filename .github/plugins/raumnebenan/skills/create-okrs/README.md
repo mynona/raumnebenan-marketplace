@@ -51,7 +51,7 @@ Example key results:
 
 ## Output
 
-One OKR set per objective, saved to `.rn-discovery/okrs/<objective-id>/okrs.md` in the workspace root (or in a folder you name). `.rn-discovery/` is the shared root for all raumnebenan discovery skills; each objective gets its own subfolder.
+One OKR set per objective, saved to `.rn/discovery/okrs/<objective-id>/okrs.md` in the workspace root (or in a folder you name). `.rn/discovery/` is the shared root for all raumnebenan discovery skills; each objective gets its own subfolder.
 
 The table (Markdown format) is the **primary output** (no HTML visualization). The objective ID is the kebab-case form of a short objective name you confirm (e.g. `improve-customer-service-response-time`). Template: `templates/okrs.md`.
 

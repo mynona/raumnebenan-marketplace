@@ -39,7 +39,7 @@ Skills are atomic and work on their own. On top of them the plugin offers two gu
 | `wf-usability-research` | Research | `generate-research-plan` (skipped if a plan exists), then `generate-usability-testing-script` | research plan and research script |
 | `wf-discovery-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-friends-family-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
-| `wf-persona-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-persona-interview` | Research | `generate-research-plan` (skipped if a plan exists), then `generate-persona-interview-script` | research plan, research script, question map and guide |
 | `wf-shadowing` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-diary-study` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-survey` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
@@ -50,3 +50,24 @@ Skills are atomic and work on their own. On top of them the plugin offers two gu
 Install **raumnebenan** from the [raumnebenan marketplace](https://github.com/mynona/raumnebenan-marketplace) using your agent client's plugin manager. For clients that support remote MCP servers directly, configure the endpoint above.
 
 See the [marketplace README](../../../README.md) for client-specific setup instructions.
+
+## Output folders
+
+All default skill outputs live under `.rn/` in the workspace root:
+
+- `.rn/discovery/research/<research-id>/`: research plans, scripts, question maps and guides.
+- `.rn/discovery/opportunities/<opportunity-id>/`: opportunity canvases.
+- `.rn/discovery/five-whys/<id>/`: 5 Whys tables.
+- `.rn/discovery/okrs/<objective-id>/`: OKR sets.
+- `.rn/stakeholder/<application-id>/`: stakeholder maps.
+- `.rn/workshops/<workshop-id>/`: workshop plans and visualizations.
+
+Explicit output folders supplied by the user still take precedence. To migrate older outputs, move `.rn-discovery/` to `.rn/discovery/`, `.rn-stakeholder/` to `.rn/stakeholder/`, and `.rn-workshops/` to `.rn/workshops/` without overwriting existing files. Move complete topic folders, including every version and companion file, so update commands and workflows can find them.
+
+## MCP approvals and workflow speed
+
+Approvals belong to the agent client, not to skills or plugin configuration. In VS Code, run **Chat: Manage Tool Approval** and select the `raumnebenan` MCP server or its individual knowledge tools. Where offered, **without approval** permits execution without another prompt; **without reviewing result** is a separate choice about reviewing returned content. Prefer approval limited to the knowledge tools you intend to use, rather than global approval of all tools.
+
+The available approval scopes depend on the harness and organization policy. Session permission levels are session-wide, but do not assume that an MCP approval for one call is inherited by every subagent. Skills cannot grant that permission themselves. See [VS Code approvals and permissions](https://code.visualstudio.com/docs/agents/run/approvals).
+
+Workflows fetch the required method articles in the main session before dispatch, batch slugs where supported, and pass the retrieved content and source references to their steps. Steps reuse those articles across resumes and later steps instead of fetching them again. This reduces repeated MCP calls and subagent approval stalls without bypassing the client's approval or content-review controls.

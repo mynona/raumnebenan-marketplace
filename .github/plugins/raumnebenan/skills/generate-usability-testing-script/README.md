@@ -56,7 +56,7 @@ Interviewer instructions are **italic** and never read aloud: `*Turn on voice re
 
 ## Output
 
-One script per research (or per participant segment), saved to `.rn-discovery/research/<research-id>/research-script.md` next to the plan. Existing scripts receive a new `-vN` revision, never an overwrite. The frontmatter `status` is `draft` for the first version, then `review needed` while placeholders remain and `completed` once none are left. Template: [templates/research-script.md](templates/research-script.md). Patterns and question library: [resources/script-patterns.md](resources/script-patterns.md).
+One script per research (or per participant segment), saved to `.rn/discovery/research/<research-id>/research-script.md` next to the plan. Existing scripts receive a new `-vN` revision, never an overwrite. The frontmatter `status` is `draft` for the first version, then `review needed` while placeholders remain and `completed` once none are left. Template: [templates/research-script.md](templates/research-script.md). Patterns and question library: [resources/script-patterns.md](resources/script-patterns.md).
 
 ## Closing detail gaps
 

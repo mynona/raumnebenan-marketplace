@@ -2,6 +2,9 @@
 
 All notable changes to the `raumnebenan` plugin will be documented in this file.
 
+## 1.0.9
+- Add `generate-persona-interview-script`: creates a persona interview script, a printable question map and a facilitator guide from a research plan or a subject, with guidance for analysing interviews and mapping findings to role-based personas and job maps.
+
 ## 1.0.8
 - Rename the planning skills with a `generate-` prefix: `generate-research-plan`, `generate-workshop-plan`, `generate-opportunity-canvas`, `generate-stakeholder-map`, `generate-usability-testing-script`.
 - Add `start-research` and one `wf-*` workflow per research type (usability research, discovery interview, Friends & Family interview, persona interview, shadowing, diary study, survey). Each workflow presets the research type, so `generate-research-plan` no longer asks for it. Only `wf-usability-research` also generates a script; the other workflows end at the research plan.

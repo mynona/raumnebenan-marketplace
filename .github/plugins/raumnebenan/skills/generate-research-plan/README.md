@@ -14,13 +14,15 @@ The research plan is the main **alignment tool** within the research team and wi
 
 The skill first asks which **feature, product or service** the research is about, then **what you want to learn**, even if your request already mentions it. This is the most important step: the skill challenges vague, solution-shaped, leading or reasonless learning targets until they are sharp. It derives the research objectives from them, asks **from whom you can learn**, and only then **proposes the kind of research** from your objectives and participants. Everything after that follows the objective: participants, timeline, logistics, team, and the wording of the emails. The plan is **high level**: the research type is only selected; scripts, tasks and questions belong to the method itself (dedicated skills per research type will follow). Unanswered questions become explicit gaps instead of invented content.
 
+When run inside a workflow, unanswered interview questions are asked in the main chat, not left as a pending subagent confirmation. If the workflow resumes the skill, it carries forward the answers already given and pre-fills repeated fields with the previous answer as a proposal.
+
 ## Interview rounds
 
 | Round | Topic |
 |---|---|
 | 0 | The feature, product or service, as a short name (also the plan title and the folder name) |
 | 1 | **What do you want to learn?**, challenged until sharp · confirm research objectives · expected outcomes and decisions |
-| 2 | **From whom can we learn?** · number and language · assumed user wants · who else approaches them |
+| 2 | **From whom can we learn?** (if you are unsure who the users are, the skill helps to define them: consumer or business context, end user or functional actor such as doer or chooser) · number and language · assumed user wants · who else approaches them |
 | 3 | **Kind of research**: proposed from the objectives and participants, you select · follow-ups for the chosen type (scenario, persona hypothesis, diary task, survey reach, observers, session length) |
 | 4 | Stakeholders · timeline and **country or region** (for the public holiday check) · location, tool and screen sharing · data protection and confidentiality · **why it matters to participants** · invitation details · incentive |
 | 5 | Team · budget · risks · follow-up actions |
@@ -28,6 +30,10 @@ The skill first asks which **feature, product or service** the research is about
 ## Research types
 
 You select one or more of seven types. [resources/research-types.md](resources/research-types.md) describes them and holds the planning values the skill proposes (marked as assumptions).
+
+## Who to learn from
+
+In round 2 the plan names the **kind of user** per participant segment: the end user (B2C) or, in B2B, the functional actor such as doer, chooser, user administrator or compliance officer. If you are not sure who the users are, or answer with "our users", the skill helps you to define them with [resources/user-definition.md](resources/user-definition.md), based on the article [What is a user?](https://www.raumnebenan.de/reader/sense-toolbox/what-is-a-user/).
 
 | Type | Choose it when you want to learn … |
 |---|---|
@@ -53,7 +59,7 @@ You select one or more of seven types. [resources/research-types.md](resources/r
 | Budget, risks and challenges | Budget items, risks |
 | Research team | Roles and names |
 | Follow-up actions | Presentations, stakeholder involvement |
-| Communication templates | **Invitation, reminder and confirmation emails** written for this research |
+| Communication templates | **Invitation, reminder and confirmation emails** written for this research; a two-step invitation for persona interviews |
 | Detail gaps and open questions | Every open item and who should clarify it |
 | Facilitation notes | Well supported, thin, next step |
 
@@ -64,12 +70,12 @@ You select one or more of seven types. [resources/research-types.md](resources/r
 - **Facts versus suggestions.** Items are tagged `(source: "…")` when you stated them, `(assumption)` when the skill suggested them, and `(detail needed: …)` when missing.
 - **Emails say why it matters to the participant.** Every invitation and reminder first states the **stake** (why the topic affects them) and the **impact** (what their input can really influence, and that they hear what changed if you plan it), then what you ask of them. Only what you stated, nothing promised beyond it.
 - **Online sessions are unmistakable.** Invitation, reminder and confirmation name the tool, say whether screen sharing is involved and what is shared, and state the duration in minutes as its own "At a glance" line.
-- **Emails fit the research.** Variant A for usability testing, shadowing, discovery and persona interviews, B for Friends & Family interviews, C when a contact pre-aligned the invitation, D for surveys, E for diary studies; recording and incentives are mentioned only when planned. `{participant name}`, `{date}` and `{time with timezone}` are filled when scheduling.
+- **Emails fit the research.** Variant A for usability testing, shadowing and discovery interviews, B for Friends & Family interviews, C when a contact pre-aligned the invitation, D for surveys, E for diary studies, F for persona interviews (only when one is selected); recording and incentives are mentioned only when planned. `{participant name}`, `{date}` and `{time with timezone}` are filled when scheduling.
 - **Nothing invented.** No names, organisations, numbers, participants, dates, budgets, tools, or links beyond your input.
 
 ## Output
 
-One plan per research, saved to `.rn-discovery/research/<research-id>/research-plan.md` in the workspace root (or in a folder you name). `.rn-discovery/` is the shared root for all raumnebenan discovery skills. There is no HTML visualization. Template: [templates/research-plan.md](templates/research-plan.md).
+One plan per research, saved to `.rn/discovery/research/<research-id>/research-plan.md` in the workspace root (or in a folder you name). `.rn/discovery/` is the shared root for all raumnebenan discovery skills. There is no HTML visualization. Template: [templates/research-plan.md](templates/research-plan.md).
 
 The research ID is the kebab-case form of the short name you give for the subject in round 0 (for example `checkout`). If that folder already exists for a different research, the skill asks once for a distinguishing name (for example `checkout-usability-testing`). Existing plans receive a new `-vN` revision, never an overwrite. The frontmatter `status` is `draft` for the first version, then `review needed` while details remain open and `completed` once none are left.
 

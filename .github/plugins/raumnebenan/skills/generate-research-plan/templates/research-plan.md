@@ -55,9 +55,11 @@ Scripts, tasks and questions are not part of this plan; they belong to the metho
 
 **From whom can we learn?**
 
-| Segment or role | Research objective it serves | Selection criteria | Number | Language |
-|---|---|---|---|---|
-| ... | Leading question 1 | ... (source: "...") | ... (detail needed: ...) | ... |
+| Segment or role | Kind of user | Research objective it serves | Selection criteria | Number | Language |
+|---|---|---|---|---|---|
+| ... | <end user, or in B2B the functional actor, for example doer, chooser, user administrator, compliance officer> (source: "...") | Leading question 1 | ... (source: "...") | ... (detail needed: ...) | ... |
+
+- Context: <B2C | B2B | both>. Situation or interaction the research is about (B2C): ... (source: "...")
 
 **Roles and assumed user wants**
 
@@ -66,7 +68,7 @@ Scripts, tasks and questions are not part of this plan; they belong to the metho
 | ... | ... (assumption) |
 
 - Scenario: ... (source: "...")
-- Persona hypothesis (persona interviews only): roles expected, kind of persona, output wanted. ... (assumption)
+- Persona hypothesis (persona interviews only): roles expected for role-based personas, output wanted. ... (assumption)
 - Diary task (diary study only): the specific task participants record and how (notes, form, messages). ... (detail needed: ...)
 - Reach (survey only): own customers or users, access panel, in-app, email link. ... (source: "...")
 - Backup participants: ... (assumption)
@@ -159,7 +161,7 @@ Written for this research. Every invitation and reminder first says **why it mat
 
 ## Invitation
 
-**Variant A: usability testing, shadowing, discovery interview or persona interview**
+**Variant A: usability testing, shadowing or discovery interview**
 
 ```text
 Subject: <topic as participants know it>: your experience can shape it
@@ -170,7 +172,7 @@ Dear {participant name},
 
 <Impact: what their input can influence, for example "What you tell us will directly influence <decision or improvement>."> <Feedback loop, only if planned: "We will tell you what we changed based on your input.">
 
-We would like to learn from you: <discovery or persona interview: your job, your daily workflow and your challenges | shadowing: how you work with <product or process>; we observe while you do your tasks and you share your screen | usability testing: you try a few small tasks with <prototype or product>>. There are no right or wrong answers; we are here to learn from you, not to test you.
+We would like to learn from you: <discovery interview: your job, your daily workflow and your challenges | shadowing: how you work with <product or process>; we observe while you do your tasks and you share your screen | usability testing: you try a few small tasks with <prototype or product>>. There are no right or wrong answers; we are here to learn from you, not to test you.
 
 At a glance:
 – Duration: about <duration>
@@ -290,6 +292,32 @@ Kind regards,
 <sender name>
 ```
 
+**Variant F: persona interview (only when a persona interview is selected; two-step: this short email secures buy-in, the details follow in the confirmation)**
+
+```text
+Subject: Interview: <topic as participants know it>
+
+Dear {participant name},
+
+<Stake: why the topic affects them, in their terms, for example "<product, tool or topic> is part of your daily work, so what we learn about it directly affects you.">
+
+<Impact: what their input can influence, for example "What you tell us will directly influence <decision or improvement>."> <Feedback loop, only if planned: "We will tell you what we changed based on your input.">
+
+We would like to learn about your job and your daily workflow: your tasks, the challenges you face and what helps you. There are no right or wrong answers; we are here to learn from you, not to test you. What you tell us describes a role, not you personally, and is kept confidential and anonymised.
+
+At a glance:
+– Duration: about <duration>
+– Format: <online call via <tool> | on-site at <location>>
+– Language: <language>
+
+If you are interested, please let us know by <deadline> and which time slot(s) fit best for you within <scheduling window>. We will then send you the details.
+
+Thank you very much for considering this invitation!
+
+Kind regards,
+<sender name>
+```
+
 ## Reminder
 
 ```text
@@ -327,10 +355,10 @@ You will soon receive an invitation for <the online call | the on-site visit>:
 
 As already communicated, we will focus on <what we ask about, in participant terms>:
 
-• <topic 1>
-• <topic 2>
+• <topic 1 (persona interview: your job and your daily workflow)>
+• <topic 2 (persona interview: your tasks and the challenges you face)>
 
-<What to prepare, only if needed: access to <product or prototype>, a screen you can share, a quiet place.>
+<What to prepare, only if needed: access to <product or prototype>, a screen you can share, a quiet place. Persona interview: no preparation is needed.>
 <Recording sentence, only if recording is planned: purpose, who sees it, deletion.>
 All information you provide is kept strictly confidential and is anonymised before we share aggregated learnings with others.
 

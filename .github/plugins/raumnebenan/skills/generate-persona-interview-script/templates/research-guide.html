@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="research-type" content="persona-interview">
+<meta name="phase" content="research guide">
+<meta name="id" content="{{OUTPUT_FILE_SLUG}}">
+<meta name="status" content="{{STATUS}}">
+<meta name="created" content="{{CREATED}}">
+<title>Persona interview guide: {{RESEARCH_NAME}}</title>
+<!--
+  Rendering instructions (replace double-curly-brace placeholders; delete this comment in the output):
+  - This is a concise facilitator reference. Keep its method, checklists and mapping tables.
+    Do not expand it into an essay or copy the question map or spoken script.
+  - Fill only placeholders. Keep English unless the user asks otherwise.
+  - Placeholders:
+      {{OUTPUT_FILE_SLUG}}      <research-id>-research-guide, with any version suffix
+      {{STATUS}}                draft | review needed | completed
+      {{CREATED}}               creation date, YYYY-MM-DD
+      {{RESEARCH_NAME}}         research name
+      {{QUESTION_MAP_FILE}}     question-map.html, with the matching version suffix
+      {{SCRIPT_FILE}}           research-script.md, with the matching version suffix
+      {{TOPIC}}                 subject as participants know it
+      {{LEARNING_GOAL}}         learning goal, one or two short sentences
+      {{ROLES}}                 expected roles (persona hypothesis)
+      {{DURATION}}              session length in minutes
+      {{PARTICIPANTS_PER_ROLE}} participants per role
+      {{LANGUAGE}}              interview language
+      {{ADDONS}}                selected add-ons, or "none"
+      {{LEAD_INTERVIEWER}}, {{NOTE_TAKER}}, {{ANALYST}}   names, or "…"
+      {{ORGANISATION}}          organisation or service in card 2
+      {{PRODUCTS}}              product or service probes in card 2
+      {{OPEN_DETAILS}}          one <li> per open detail, or <li>None.</li>
+  - Unknowns: <span class="gap">detail needed: …</span>, also listed in OPEN_DETAILS.
+    Never invent values. Preserve decisions, assumptions and open details when shortening inputs.
+  - Escape &, <, > in inserted text. Add no external resources.
+-->
+<style>
+  :root { --ink: #1c1c1e; --muted: #5d6166; --line: #d4d7da; --bg: #f1f2f3; --card: #fff;
+          --who: #e5e6e8; --why: #e0e9f4; --how: #fbe9e8; --gap: #a12a2a; --iv: #5d4b00; --ivbg: #fff8e1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; background: var(--bg); color: var(--ink); line-height: 1.5;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .page { max-width: 1000px; margin: 0 auto; }
+  header.top h1 { margin: 0 0 4px; font-size: 1.6rem; }
+  header.top p { margin: 0 0 6px; color: var(--muted); }
+  .status { display: inline-block; font-size: .75rem; font-weight: 600; padding: 1px 8px; border: 1px solid var(--muted); border-radius: 10px; }
+  nav.toc { margin: 14px 0 18px; padding: 10px 14px; background: var(--card); border-radius: 6px; font-size: .9rem; }
+  nav.toc a { margin-right: 14px; white-space: nowrap; color: inherit; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  section { background: var(--card); border-radius: 6px; padding: 16px 20px 18px; margin-bottom: 16px; }
+  section.alt1 { border-left: 6px solid var(--who); } section.alt2 { border-left: 6px solid var(--why); } section.alt3 { border-left: 6px solid var(--how); }
+  h2 { margin: 0 0 10px; font-size: 1.25rem; }
+  h3 { margin: 18px 0 6px; font-size: 1.02rem; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0 0 8px; padding-left: 1.3em; } li { margin-bottom: 4px; }
+  .mapbtn { display: inline-block; margin: 4px 0 2px; padding: 6px 12px; border: 1px solid var(--ink); border-radius: 4px; color: var(--ink); text-decoration: none; font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: .88rem; }
+  th, td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f8; }
+  .glance { display: grid; grid-template-columns: 220px 1fr; gap: 4px 14px; margin: 0; }
+  .glance dt { font-weight: 600; } .glance dd { margin: 0; }
+  .iv { background: var(--ivbg); color: var(--iv); font-style: italic; padding: 5px 10px; border-left: 3px solid #e0b800; margin: 0 0 8px; }
+  .say { border-left: 3px solid var(--line); padding-left: 12px; }
+  .gap { color: var(--gap); font-weight: 600; font-size: .85em; border: 1px solid currentColor; border-radius: 8px; padding: 0 6px; background: #fff; }
+  .credit { font-size: .75rem; color: var(--muted); margin-top: 10px; } .credit a { color: inherit; }
+  @media (max-width: 700px) { .glance { grid-template-columns: 1fr; } body { padding: 12px; } }
+  @page { size: A4; margin: 12mm; }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    nav.toc, .mapbtn { display: none; }
+    section { padding: 0 0 6px; border-radius: 0; break-inside: auto; } h2, h3 { break-after: avoid; }
+    tr, .iv { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <h1>Persona interview guide: {{RESEARCH_NAME}}</h1>
+  <p>Facilitator checklist. Use the script for spoken wording and the question map for the conversation.</p>
+  <p><span class="status">{{STATUS}}</span> · created {{CREATED}}</p>
+  <p><a class="mapbtn" href="{{QUESTION_MAP_FILE}}">Open the question map</a> · <a href="{{SCRIPT_FILE}}">Interview script (Markdown)</a></p>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#glance">At a glance</a>
+  <a href="#todo">Preparation</a>
+  <a href="#usage">Using the map</a>
+  <a href="#techniques">Techniques</a>
+  <a href="#observations">After the interview</a>
+  <a href="#cards">Card reference</a>
+  <a href="#customisation">Customisation</a>
+  <a href="#analysis">Analysis and mapping</a>
+  <a href="#jobmap">Job map</a>
+  <a href="#uses">Using the result</a>
+  <a href="#open">Open details</a>
+</nav>
+
+<section id="glance" class="alt1">
+  <h2>At a glance</h2>
+  <dl class="glance">
+    <dt>Subject</dt><dd>{{TOPIC}}</dd>
+    <dt>Learning goal</dt><dd>{{LEARNING_GOAL}}</dd>
+    <dt>Participants / roles</dt><dd>{{ROLES}}</dd>
+    <dt>Interviews</dt><dd>about {{DURATION}} minutes; {{PARTICIPANTS_PER_ROLE}} per role</dd>
+    <dt>Language</dt><dd>{{LANGUAGE}}</dd>
+    <dt>Add-ons (in the script)</dt><dd>{{ADDONS}}</dd>
+    <dt>Team</dt><dd>interviewer {{LEAD_INTERVIEWER}}; note taker {{NOTE_TAKER}}; second analyst {{ANALYST}}</dd>
+  </dl>
+</section>
+
+<section id="todo" class="alt1">
+  <h2>Preparation</h2>
+  <ul>
+    <li>Send the plan's invitation, confirmation and reminder. Check tools, access and recording arrangements.</li>
+    <li><strong>Pilot with two participants.</strong> Adjust your approach, not the map's questions.</li>
+    <li>Print one landscape question map per interview; add participant and date.</li>
+    <li>Review existing participant data. Recruit people who do the job, not only decision makers who delegate it. Start with typical cases.</li>
+    <li>Track coverage in a <strong>segment × role matrix</strong>. Optionally sketch a rough job map to discuss.</li>
+  </ul>
+</section>
+
+<section id="usage" class="alt2">
+  <h2>Using the map</h2>
+  <ol>
+    <li><strong>Start with cards 1–3:</strong> Role, Right Participant?, Main job. Then follow the conversation, not card order.</li>
+    <li><strong>Bold = main question; regular = probe.</strong> Use probes when answers lack detail. Explore pains, gains and emotions within the job, not as a separate questionnaire.</li>
+    <li><strong>Follow the timeline.</strong> Ask what happens before and after each step; compare past and present when useful.</li>
+    <li><strong>Cover circumstances and needs.</strong> Ask why the task matters and what changes across situations. Understand the whole job, not just your solution.</li>
+    <li><strong>Ask openly, one idea at a time.</strong> Do not suggest answers or reveal hypotheses. Count silently to seven before rephrasing or moving on.</li>
+    <li>Take notes and cross out individual questions: click, Enter / Space, or pen; repeat to undo. Use remaining questions at the end.</li>
+    <li>Save product explanations for the end. Answer questions about consent, privacy or continuing immediately.</li>
+  </ol>
+</section>
+
+<section id="techniques" class="alt2">
+  <h2>Techniques</h2>
+  <ul>
+    <li><strong>Goal first:</strong> “Why?” finds the outcome; “How?” reveals the steps. Ask for a recent case, not general opinions.</li>
+    <li><strong>No single main job?</strong> Walk through one recent example. Probe seasonal variation, triggers, waiting and decisions outside their control.</li>
+    <li><strong>Check understanding:</strong> summarise and invite corrections. Clarify whether they mean your organisation or their work in general.</li>
+    <li><strong>Features are clues, not needs.</strong> Ask what they want to achieve or avoid. Clarify vague terms such as “easier”.</li>
+    <li>Probe effort, waste, uncertainty, positives and frustrations as they arise. Avoid repeated empathy questions, leading prompts and rating scales.</li>
+    <li>Note related jobs and return to the core job. Pause for interruptions; record the circumstance and offer to reschedule.</li>
+    <li><strong>Optional live sketch:</strong> start at Execute, work forward and backward, then check the steps with the participant.</li>
+  </ul>
+</section>
+
+<section id="observations" class="alt2">
+  <h2>After the interview</h2>
+  <p>Immediately record their job title, vocabulary, habits, observed skills and reactions. Note interruptions, sensitive topics and unclear questions. Keep positives and follow-up questions alongside pains.</p>
+</section>
+
+<section id="cards" class="alt2">
+  <h2>Card reference</h2>
+  <table>
+    <caption>Question map → analysis dimensions</caption>
+    <thead><tr><th scope="col">Card</th><th scope="col">Capture</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1 Role</th><td>Title, responsibilities, skills, job in one sentence</td></tr>
+      <tr><th scope="row">2 Right Participant?</th><td>Products used, discovery and circumstances of use</td></tr>
+      <tr><th scope="row">3 Main job · Goals</th><td>Tasks, frequency, volume, personal and company goals, job statement</td></tr>
+      <tr><th scope="row">Related job(s) · Technology</th><td>Other tasks and tools</td></tr>
+      <tr><th scope="row">Challenges · Gains · Emotions</th><td>Pains, gains, feelings, success and ideal outcome</td></tr>
+      <tr><th scope="row">Process · timeline</th><td>Stages, tasks, triggers, waiting and handovers</td></tr>
+      <tr><th scope="row">Job Ecosystem</th><td>Departments, task sources, support and decision makers</td></tr>
+      <tr><th scope="row">Opportunities / Needs</th><td>Avoided outcomes, workarounds, wasted time, unmet needs</td></tr>
+      <tr><th scope="row">Circumstances / Situation</th><td>Rules, timing, decision conditions, superiors' expectations, performance, appreciation and desired social image</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="customisation" class="alt2">
+  <h2>Customisation</h2>
+  <p>Keep the template's questions, order and emphasis. Change only organisation, product probes, header and language.</p>
+  <dl class="glance">
+    <dt>Organisation (card 2)</dt><dd>{{ORGANISATION}}</dd>
+    <dt>Product probes (card 2)</dt><dd>{{PRODUCTS}}</dd>
+    <dt>Header</dt><dd>research name, subject, expected roles, interviewer</dd>
+    <dt>Language</dt><dd>{{LANGUAGE}}; translate faithfully</dd>
+  </dl>
+</section>
+
+<section id="analysis" class="alt1">
+  <h2>Analysis and mapping</h2>
+  <p><strong>Find patterns first; create personas afterwards.</strong> Work with a second analyst to challenge bias.</p>
+  <ol>
+    <li><strong>Structure:</strong> one spreadsheet row per participant; one column per dimension from the card reference. Add existing company / segment data, observations, original quotes and transcript locations.</li>
+    <li><strong>Code:</strong> mark transcripts or notes with one shared colour legend: tasks, goals, setup, skills, motivation, gains, pains, personal drivers. A passage can have several codes. AI may assist; check against the source. Use one analysis language and keep original quotes beside translations. Exclude answers to leading or misunderstood questions from evidence.</li>
+    <li><strong>Validate:</strong> add quantitative reports or behavioural data when they match participants or segments. They complement, not replace, interviews.</li>
+    <li><strong>Find patterns:</strong> compare titles, job descriptions and main jobs; also look for unexpected similarities. Compare goals and circumstances across organisations. Use “When …, I need … because …”. Separate feature wants from underlying needs; only needs enter the persona. Count interviews in each segment × role cell.</li>
+    <li><strong>Map:</strong> draft one persona per cluster, then merge similar drafts into role-based personas. Include role, main jobs and goals. Aim for at least 5 participants per role; 7–10 per target group is preferable. Flag small, indirect or unrepresentative samples. Keep a detailed version; simplify for workshops. Let a matching participant correct the draft before wider use: they should recognise the role, not themselves.</li>
+  </ol>
+  <table>
+    <caption>Persona card ← question map</caption>
+    <thead><tr><th scope="col">Persona card</th><th scope="col">Source</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">I am responsible for</th><td>Role, Main job, Related job(s)</td></tr>
+      <tr><th scope="row">I get my tasks from</th><td>Job Ecosystem, Circumstances</td></tr>
+      <tr><th scope="row">My skills</th><td>Role</td></tr>
+      <tr><th scope="row">I use</th><td>Technology, Right Participant?</td></tr>
+      <tr><th scope="row">I want to · My goals</th><td>Main job, Goals, expected performance</td></tr>
+      <tr><th scope="row">Environment</th><td>Job Ecosystem, Circumstances</td></tr>
+      <tr><th scope="row">My concerns · Pain points</th><td>Challenges, Opportunities / Needs</td></tr>
+      <tr><th scope="row">Gains</th><td>Gains, Emotions / Success</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="jobmap" class="alt1">
+  <h2>Job map and iteration</h2>
+  <p>Create one map per main job; keep other jobs as related. Describe <strong>what and why, not tools or solutions</strong>. Show the ideal job flow, not the customer journey through your offering.</p>
+  <table>
+    <caption>Job map element ← question map</caption>
+    <thead><tr><th scope="col">Element</th><th scope="col">Write / source</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Performer</th><td>Name the person by the job they do. ← Role</td></tr>
+      <tr><th scope="row">Statement</th><td>Verb + object + optional context; stable and solution-free. ← Main job</td></tr>
+      <tr><th scope="row">Objective</th><td>“I want to …”: the main outcome. ← Goals, Main job</td></tr>
+      <tr><th scope="row">Stages and tasks</th><td>Define → locate → prepare → confirm → execute → monitor → modify → conclude. Rename for the domain; add concrete tasks. The eight steps guide, not limit, a job that may need 10–20 steps. ← Process, timeline</td></tr>
+      <tr><th scope="row">Triggers and circumstances</th><td>When, why and who starts the job; timing and measurement. ← Process, Circumstances</td></tr>
+      <tr><th scope="row">Waiting and handovers</th><td>Dependencies and decisions outside their control. ← Process, Job Ecosystem</td></tr>
+      <tr><th scope="row">Stage priorities</th><td>What matters most at each step. ← Process</td></tr>
+      <tr><th scope="row">Rules and constraints</th><td>What they must or must not do. ← Circumstances</td></tr>
+      <tr><th scope="row">Needs</th><td>Measurable success: direction + measure + object + optional context, e.g. “Minimise time spent correcting errors”. Stable; no technology or solution. ← Opportunities / Needs, Circumstances</td></tr>
+      <tr><th scope="row">Emotional / social factors</th><td>How they want to feel / be seen. ← Emotions, Gains, Job Ecosystem, Circumstances</td></tr>
+    </tbody>
+  </table>
+  <p>Validate with participants and stakeholders. Refine as interviews, behaviour, markets or technology change; check against other research and quantitative data. Optional follow-up: review the draft or shadow a willing participant for half a day.</p>
+</section>
+
+<section id="uses" class="alt1">
+  <h2>Using the result</h2>
+  <ul>
+    <li><strong>Competition:</strong> compare anything that helps the job, across product categories; find poorly served needs.</li>
+    <li><strong>New services:</strong> match the persona's needs to a value proposition canvas.</li>
+    <li><strong>Roadmap and stories:</strong> cover end-to-end jobs; write the user's “in order to”, not just technical intent.</li>
+    <li><strong>Validation:</strong> measure an existing process to check the persona, job map and experience.</li>
+  </ul>
+</section>
+
+<section id="open">
+  <h2>Open details</h2>
+  <ul>
+    {{OPEN_DETAILS}}
+  </ul>
+</section>
+
+<p class="credit">
+  Method: <a href="https://www.raumnebenan.de/reader/research-methods/research-persona/">Evidence based personas</a> ·
+  <a href="https://www.raumnebenan.de/reader/sense-toolbox/jobs-to-be-done/">Jobs-to-be-done</a>
+</p>
+
+</div>
+</body>
+</html>
