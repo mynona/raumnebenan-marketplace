@@ -2,10 +2,8 @@
 
 All notable changes to the `raumnebenan` plugin will be documented in this file.
 
-## 1.0.10
-- Add `generate-shadowing-script`: a short interview for the user journey as the observer imagines it (what does the participant do first, then next; the order can be changed), which fills the gaps itself and creates a shadowing script (briefing, observation rules, post-study interview) and a printable question map along the journey with shadowing and empathy map questions. `wf-shadowing` now runs it after `generate-research-plan`.
-- `generate-research-plan` asks fewer questions: five rounds instead of six. Subject and learning goal share one form, and the plan name, expected outcomes, participant numbers, language, session length, observers, sender, scheduling window, legal framework to check, confidentiality wording, incentive and risks are proposed and confirmed once in a final check instead of asked. Budget and follow-up actions are no longer asked and stay open details.
-- `start-research` opens with a two-sentence intro: plan first, then the detailed research set up through questions.
+## 1.0.11
+- Add `generate-shadowing-script`: a short interview for the user journey as the observer imagines it (what does the participant do first, then next; the order can be changed), which fills the gaps itself and creates a shadowing script (briefing, observation rules, post-study interview) and a printable question map along the journey with shadowing and empathy map questions. `wf-shadowing` runs it after `generate-research-plan`.
 
 ## 1.0.9
 - Add `generate-persona-interview-script`: creates a persona interview script, a printable question map and a facilitator guide from a research plan or a subject, with guidance for analysing interviews and mapping findings to role-based personas and job maps.
