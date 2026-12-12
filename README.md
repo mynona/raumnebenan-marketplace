@@ -19,7 +19,7 @@ You can add the `raumnebenan` plugin to GitHub Copilot in VS Code in 3 simple st
    Add this entry to your `settings.json`:
    ```json
    "chat.plugins.marketplaces": [
-     "https://github.com/mynona/raumnebenan-marketplace"
+     "https://github.com/mynona/raumnebenan-marketplace.git"
    ]
    ```
    Save the file (`Cmd + S` / `Ctrl + S`).
@@ -37,7 +37,7 @@ You can add the `raumnebenan` plugin to GitHub Copilot in VS Code in 3 simple st
 If you use the `gh` command-line tool:
 
 ```bash
-gh copilot plugin marketplace add mynona/raumnebenan-marketplace
+gh copilot plugin marketplace add https://github.com/mynona/raumnebenan-marketplace.git
 gh copilot plugin install raumnebenan
 ```
 
@@ -83,6 +83,7 @@ Add the following to your `claude_desktop_config.json`:
   - `generate-research-plan`: Plan a user research project starting from what you want to learn: research objectives, a selected research type (Friends & Family interview, usability testing, shadowing, diary study, discovery interview, persona interview, survey), participants, stakeholders, timeline, logistics, confidentiality, risks and team, plus invitation, reminder and confirmation emails that say why the research matters to participants and what their input can change, saved as a Markdown plan to `.rn/discovery/research/<research-id>/`. The research type is asked in round 3, unless a workflow presets it. See [its README](.github/plugins/raumnebenan/skills/generate-research-plan/README.md).
   - `generate-usability-testing-script`: Turn a usability testing research plan into an executable research script that follows the flow of the application: one table per scenario with its tasks and mindset questions (expectation, usage, understanding, value), greetings, expectation management, confidentiality, warming-up question, prototype briefing, closing and the instructions for the interviewer, saved as Markdown to `.rn/discovery/research/<research-id>/research-script.md`. Tasks are business jobs in the participant's words, never instructions about the interface. See [its README](.github/plugins/raumnebenan/skills/generate-usability-testing-script/README.md).
   - `generate-persona-interview-script`: Turn a persona interview research plan (or just a subject) into an executable script for role-based personas: a customised one-page question map as printable HTML (the tested map, only organisation, products, header and language are customised), the interview script and a guide (HTML) that explains how to use the map and how to analyse the interview data and map it to a role-based persona and its job map (jobs-to-be-done). Standalone it first proposes the information it needs; saved to `.rn/discovery/research/<research-id>/`. See [its README](.github/plugins/raumnebenan/skills/generate-persona-interview-script/README.md).
+  - `generate-shadowing-script`: Turn a shadowing research plan (or just a subject) into a shadowing script and a journey question map: a short interview for the user journey as you imagine it (what does the participant do first, then next; the order can be changed), gaps filled in as assumptions, then a script with briefing, observation rules and post-study interview, and a printable question map along the journey with shadowing and empathy map questions.
 - **Start commands and workflows** (plugin only): `/raumnebenan:start-research` and one `wf-*` workflow per research type. See [Start Commands & Workflows](#-start-commands--workflows).
 
 ---
@@ -111,7 +112,7 @@ Skills are atomic and work on their own, also through the MCP server. On top of 
 | `wf-discovery-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-friends-family-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-persona-interview` | Research | `generate-research-plan` (skipped if a plan exists), then `generate-persona-interview-script` | research plan, research script, question map and guide |
-| `wf-shadowing` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-shadowing` | Research | `generate-research-plan` → `generate-shadowing-script` | research plan, shadowing script, journey question map |
 | `wf-diary-study` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-survey` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 
@@ -135,6 +136,7 @@ More start commands and workflows will be added per area. To add one, create `sk
 │       │   │   ├── generate-opportunity-canvas/        # Opportunity Canvas skill (SKILL.md, README.md, templates/)
 │       │   │   ├── generate-persona-interview-script/  # Persona interview script skill (SKILL.md, README.md, templates/)
 │       │   │   ├── generate-research-plan/             # Research plan skill (SKILL.md, README.md, templates/, resources/)
+│       │   │   ├── generate-shadowing-script/          # Shadowing script skill (SKILL.md, README.md, templates/, scripts/)
 │       │   │   ├── generate-stakeholder-map/           # Stakeholder Map skill (SKILL.md, README.md, templates/, scripts/)
 │       │   │   ├── generate-usability-testing-script/  # Usability testing script skill (SKILL.md, README.md, templates/, resources/)
 │       │   │   ├── generate-workshop-plan/             # Workshop plan skill (SKILL.md, README.md, templates/, resources/, scripts/)

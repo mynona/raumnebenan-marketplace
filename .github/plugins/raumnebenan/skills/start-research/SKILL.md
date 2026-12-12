@@ -22,6 +22,12 @@ form to learn what the user wants to find out, and one confirmation of the sugge
 
 **Ask the user** means your harness's question tool (`AskUserQuestion` in Claude Code, `ask_user` in Copilot). Without one, ask in chat as a numbered list, recommended option first, then end your turn and wait for the reply.
 
+## First output — the intro
+
+**Before any tool call or question, print this as text, once, exactly as below.** Then continue with Step 1 without waiting for a go-ahead.
+
+> I will first create a research plan, then help you set up the detailed research. I will ask you questions: each answer shapes the plan and the material you use to run the research.
+
 ## Step 1 — Ask
 
 **Ask the user** with these seven options plus **I am not sure**. If the user already said what they want — they

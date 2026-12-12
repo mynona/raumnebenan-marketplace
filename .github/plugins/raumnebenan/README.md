@@ -40,7 +40,7 @@ Skills are atomic and work on their own. On top of them the plugin offers two gu
 | `wf-discovery-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-friends-family-interview` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-persona-interview` | Research | `generate-research-plan` (skipped if a plan exists), then `generate-persona-interview-script` | research plan, research script, question map and guide |
-| `wf-shadowing` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
+| `wf-shadowing` | Research | `generate-research-plan` → `generate-shadowing-script` | research plan, shadowing script, journey question map |
 | `wf-diary-study` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 | `wf-survey` | Research | `generate-research-plan`, research type preset | research plan (no script skill yet) |
 

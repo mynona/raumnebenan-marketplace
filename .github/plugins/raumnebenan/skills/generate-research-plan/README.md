@@ -12,7 +12,7 @@ The research plan is the main **alignment tool** within the research team and wi
 /raumnebenan:generate-research-plan Update <research-name>   # close open details of a saved plan (name optional in the same session)
 ```
 
-The skill first asks which **feature, product or service** the research is about, then **what you want to learn**, even if your request already mentions it. This is the most important step: the skill challenges vague, solution-shaped, leading or reasonless learning targets until they are sharp. It derives the research objectives from them, asks **from whom you can learn**, and only then **proposes the kind of research** from your objectives and participants. Everything after that follows the objective: participants, timeline, logistics, team, and the wording of the emails. The plan is **high level**: the research type is only selected; scripts, tasks and questions belong to the method itself (dedicated skills per research type will follow). Unanswered questions become explicit gaps instead of invented content.
+The skill first asks which **feature, product or service** the research is about, and **what you want to learn** in one form, even if your request already mentions it. This is the most important step: the skill challenges vague, solution-shaped, leading or reasonless learning targets until they are sharp. It derives the research objectives from them, asks **from whom you can learn**, and only then **proposes the kind of research** from your objectives and participants. Everything after that follows the objective: participants, timeline, logistics, team, and the wording of the emails. The plan is **high level**: the research type is only selected; scripts, tasks and questions belong to the method itself (dedicated skills per research type will follow). Unanswered questions become explicit gaps instead of invented content.
 
 When run inside a workflow, unanswered interview questions are asked in the main chat, not left as a pending subagent confirmation. If the workflow resumes the skill, it carries forward the answers already given and pre-fills repeated fields with the previous answer as a proposal.
 
@@ -20,12 +20,13 @@ When run inside a workflow, unanswered interview questions are asked in the main
 
 | Round | Topic |
 |---|---|
-| 0 | The feature, product or service, as a short name (also the plan title and the folder name) |
-| 1 | **What do you want to learn?**, challenged until sharp · confirm research objectives · expected outcomes and decisions |
-| 2 | **From whom can we learn?** (if you are unsure who the users are, the skill helps to define them: consumer or business context, end user or functional actor such as doer or chooser) · number and language · assumed user wants · who else approaches them |
-| 3 | **Kind of research**: proposed from the objectives and participants, you select · follow-ups for the chosen type (scenario, persona hypothesis, diary task, survey reach, observers, session length) |
-| 4 | Stakeholders · timeline and **country or region** (for the public holiday check) · location, tool and screen sharing · data protection and confidentiality · **why it matters to participants** · invitation details · incentive |
-| 5 | Team · budget · risks · follow-up actions |
+| 1 | The feature, product or service, as a short name (also the plan title and the folder name) · **what do you want to learn?**, challenged until sharp · confirm the research objectives (prefilled, including expected outcomes and decisions) |
+| 2 | **From whom can we learn?** (if you are unsure who the users are, the skill helps to define them: consumer or business context, end user or functional actor such as doer or chooser) |
+| 3 | **Kind of research**: proposed from the objectives and participants, you select (skipped in a `wf-*` workflow) · follow-ups only for the chosen type (scenario, persona hypothesis, diary task, survey reach) |
+| 4 | Timeline and **country or region** (for the public holiday check) · format, tool and screen sharing · recording · team · stakeholders · **why it matters to participants** |
+| 5 | **Final check**: one table of everything the skill proposed for you (participants per segment, language, session length, legal framework to check, incentive, sender, risks); you only change what is wrong |
+
+**Proposed, not asked:** plan name, expected outcomes and decisions, number of participants, language, session length, observers, sender and scheduling window, legal framework to check, confidentiality wording, incentive, risks. Budget and follow-up actions stay open details for `Update <research-name>`.
 
 ## Research types
 
@@ -77,7 +78,7 @@ In round 2 the plan names the **kind of user** per participant segment: the end 
 
 One plan per research, saved to `.rn/discovery/research/<research-id>/research-plan.md` in the workspace root (or in a folder you name). `.rn/discovery/` is the shared root for all raumnebenan discovery skills. There is no HTML visualization. Template: [templates/research-plan.md](templates/research-plan.md).
 
-The research ID is the kebab-case form of the short name you give for the subject in round 0 (for example `checkout`). If that folder already exists for a different research, the skill asks once for a distinguishing name (for example `checkout-usability-testing`). Existing plans receive a new `-vN` revision, never an overwrite. The frontmatter `status` is `draft` for the first version, then `review needed` while details remain open and `completed` once none are left.
+The research ID is the kebab-case form of the short name you give for the subject in round 1 (for example `checkout`). If that folder already exists for a different research, the skill asks once for a distinguishing name (for example `checkout-usability-testing`). Existing plans receive a new `-vN` revision, never an overwrite. The frontmatter `status` is `draft` for the first version, then `review needed` while details remain open and `completed` once none are left.
 
 ## Closing detail gaps
 

@@ -61,7 +61,7 @@ Scripts, tasks and questions are not part of this plan; they belong to the metho
 
 - Context: <B2C | B2B | both>. Situation or interaction the research is about (B2C): ... (source: "...")
 
-**Roles and assumed user wants**
+**Roles and assumed user wants** (persona interviews only; delete otherwise)
 
 | Role | Assumed user wants before the research |
 |---|---|
