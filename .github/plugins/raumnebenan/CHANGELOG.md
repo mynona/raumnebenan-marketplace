@@ -2,6 +2,9 @@
 
 All notable changes to the `raumnebenan` plugin will be documented in this file.
 
+## 1.0.12
+- `generate-usability-testing-script` skill improved based on real world use case.
+
 ## 1.0.11
 - Add `generate-shadowing-script`: a short interview for the user journey as the observer imagines it (what does the participant do first, then next; the order can be changed), which fills the gaps itself and creates a shadowing script (briefing, observation rules, post-study interview) and a printable question map along the journey with shadowing and empathy map questions. `wf-shadowing` runs it after `generate-research-plan`.
 

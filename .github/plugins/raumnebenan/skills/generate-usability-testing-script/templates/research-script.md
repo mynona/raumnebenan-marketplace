@@ -7,7 +7,12 @@ phase: research script
 author: "unknown"
 ---
 
-# Script for <participant group>: <research-name>
+# Script for <research-name>
+
+## Target groups
+
+- <kind of user> (<segment or role>)
+- <kind of user> (<segment or role>) *(one bullet per participant segment this script covers; remove the unused bullet)*
 
 Semi structured moderated session. Screen recording and note taking.
 
@@ -53,17 +58,27 @@ Basically, we are sharing new feature ideas with you and you agree that you will
 
 *Hand out confidentiality agreement and get signature.*
 
+### Check before you start
+
 Please let us know if you have any questions before we start.
 
 *Turn on voice recording.*
 
-*[7-second rule, always: after every question count silently to seven, keep eye contact, and do not rephrase, add or move on before the seven seconds are over.]*
+## Tasks
+
+*[7-second rule: count silently to seven after every question. If the participant asks you a question, do not answer it. Ask: "How would you do it?", "What do you think you can do here?", "What do you think it means?" or "How do you expect it should work?"]*
+
+### Warming-up questions
 
 | I | Warming-up questions |
 |---|---|
 |  | **Please tell us a little bit about your tasks and your role with regards to <the tested feature or product>.** |
 |  | **How do you handle <this task or process> today? Which tools or processes do you use?** |
 |  | **How would you imagine a better solution would look like? What would help you?** *(Asked before showing the prototype, to understand expectations.)*|
+
+### Instructions to the <prototype / application / product / test environment, as defined in round 1>
+
+*[Interviewer note, only if a start point is needed: <which scenario or screen the participant starts on; what not to reveal yet>.]*
 
 **I will send you now a link to the prototype in the chat and would ask you to open that link and share your screen with us.**
 
@@ -85,7 +100,7 @@ For example, you might say *"I think this button will do this or that"* or *"I a
 
 Important: **We are not testing you.** We are here to learn from you. We want to understand if our solution proposal meets your needs.
 
-*[7-second rule: count silently to seven after every question. If the participant asks you a question, do not answer it. Ask: "How would you do it?", "What do you think you can do here?", "What do you think it means?" or "How do you expect it should work?"]*
+### Task 1
 
 | 1 | <Scenario title in participant terms: the situation or goal> |
 |---|---|
@@ -100,16 +115,22 @@ Important: **We are not testing you.** We are here to learn from you. We want to
 
 *[<Note taker>, would you like to add something?]*
 
+### Task 2
+
 | 2 | <Next scenario of the flow, same table anatomy> |
 |---|---|
 |  | <Situation, for example an exception or a correction: what has happened and what you want to get done.> |
 | Usage | **Please <task>.** |
 | Understanding | **<Question>** |
 
+### Overall impression
+
 | <n+1> | Overall impression |
 |---|---|
 | Value | **What is your overall impression of <the solution>?** |
 | Value | **<If you could decide on the next top features: how important would <idea> be for you?>** |
+
+## Closing
 
 | | **Closing and thank you** |
 |---|---|

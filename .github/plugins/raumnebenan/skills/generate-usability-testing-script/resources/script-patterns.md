@@ -14,14 +14,15 @@ Everything in this file is **guidance**.
 | 1 | Greetings and basic context | Spoken lines: audio check, thanks, introduction of lead interviewer and note taker |
 | 2 | Why are we doing this? | Two spoken lines: early feedback on what, and what the improvements let the participant do |
 | 3 | Expectation management | Not everything shown becomes part of the solution; speak openly; session length |
-| 4 | Confidentiality agreement and recording | Ask consent to record (transcription only, deleted afterwards); mutual confidentiality; anonymisation; hand out and sign; questions; **turn on voice recording** |
-| 5 | Warming-up question | Table "I": role and tasks; sometimes how they do it today |
-| 6 | Prototype hand-over | Link in the chat, participant opens it and shares the screen; fallback: let them control your screen |
+| 4 | Confidentiality agreement and recording | Ask consent to record (transcription only, deleted afterwards); mutual confidentiality; anonymisation; hand out and sign |
+| 4a | Check before you start | Own section after the confidentiality agreement: invite questions; **turn on voice recording** |
+| 5 | Warming-up question | Own `### Warming-up questions` section, first in `## Tasks`. Table "I": role and tasks; sometimes how they do it today |
+| 6 | Prototype hand-over | Own `###` section "Instructions to the <prototype / application / …>" (shared by blocks 6–8). Link in the chat, participant opens it and shares the screen; fallback: let them control your screen |
 | 7 | Prototype briefing | What the first screen is; not everything is clickable (grey or black area shows what is); the **role setup** the participant takes on (company, name) |
 | 8 | Task briefing | Small tasks; finish each until you think you are done and say so; **think aloud** with a simple example; **"We are not testing you. We are here to learn from you."** |
-| 9 | Scenario tables | **One table per scenario of the application flow**, holding the tasks of that scenario; see below |
+| 9 | Scenario tables | **One table per scenario of the application flow**, each under its own `### Task n` heading, holding the tasks of that scenario; see below |
 | 10 | Overall impression and priorities | Value questions across the flow: overall impression, benefit, what is missing, "if you could decide on the next top features…" |
-| 11 | Closing and thank you | One closing table; **deliberate pause**; thanks; **turn off recording device** |
+| 11 | Closing and thank you | Own `## Closing` section. One closing table; **deliberate pause**; thanks; **turn off recording device** |
 
 ## What can be tested
 
@@ -61,6 +62,12 @@ A **scenario** is one situation the participant is in, with a goal that makes se
 
 Probes: "Why did you start here?" · "What were you looking for?" · "Why do you think that is?" · "When was the last time you needed …?"
 
+**Keep every question short.** One sentence, one idea, short and to the point (a maximum of 15 words as guideline; what you ask decides); no enumerations, no two questions joined by "and". Split instead of stacking, one question per row:
+
+| Too long | Short, in separate rows |
+|---|---|
+| "What do you think happened to your items? How clear is it which ones were accepted, why some need changes, and why one ended up in the wrong place?" | "What do you think happened to your items?" · "How clear is it which ones were accepted and why do you think some were not?" · "How understandable was it what to do with the ones that were not accepted?" |
+
 ## Interviewer instructions (inline, not spoken)
 
 Stage directions sit **inside the script**, where the interviewer needs them. Families:
@@ -79,7 +86,7 @@ From the article (rules for the lead interviewer):
 - Give open-ended tasks with only the necessary minimum of information; observe how the participant accomplishes them.
 - **Do not answer a question immediately.** Turn it back with the standard questions: **"How would you do it?"** (the main one), **"What do you think you can do here?"**, **"What do you think it means?"** and **"How do you expect it should work?"** (also for a function that is not in the prototype). If you only wanted to know whether something was understood, you may confirm the reply and move on.
 - The first screen of the prototype holds no research data yet; use it to explain what you expect.
-- **Do not fill pauses: the 7-second rule.** After every question, count silently to seven, keep eye contact, and resist the urge to rephrase, add information or ask the next question. Participants need time to think, and the pause often triggers the most useful remark. This applies to every question of the script, always.
+- **Do not fill pauses: the 7-second rule.** After every question, count silently to seven, keep eye contact, and resist the urge to rephrase, add information or ask the next question. Participants need time to think, and the pause often triggers the most useful remark. This applies to every question of the script, always. In the script it is written once, as the note under `## Tasks`, with the rule to ask "How would you do it?" instead of answering participant questions.
 - Repeat that you are not testing the participant.
 - Observers pass questions to the lead interviewer and never interrupt.
 
@@ -105,5 +112,6 @@ From the article (rules for the lead interviewer):
 - Testing on static pictures: participants can only comment, not act; prepare an interactive mockup.
 - A task that names the button, the screen or the path, or tells the participant to click, open or select something ("Please find and use the view button to preview the contract document."): state the business job instead ("Please review the contract document."). Finding the way on their own is what the test measures. Put the expected path in an interviewer-only note after the task.
 - A question that contains the hypothesis ("Don't you think the new filter is easier?").
+- A long or multi-part question (several sentences, an enumeration, two questions joined by "and"): split it into short questions, one per row.
 - More questions than time: cut Understanding questions to the ones that serve a research objective; keep Value questions for the end of the scenario.
 - Several questions in one cell without a cue for which one is optional.

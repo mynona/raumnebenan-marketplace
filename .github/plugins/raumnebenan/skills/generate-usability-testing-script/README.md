@@ -30,15 +30,19 @@ With a plan from `generate-research-plan` the skill reads objectives, participan
 
 | Section | Content |
 |---|---|
+| Title and Target groups | `# Script for <research-name>`, then `## Target groups` with one bullet per participant segment, as `<kind of user> (<segment or role>)` |
 | To do | Invitation sent, link tested, agreement ready, observers briefed |
 | Greetings and basic context | Audio check, thanks, introductions |
 | Why are we doing this? | What is tested and what participants can do with it |
 | Expectation Management | Not everything becomes part of the solution; speak openly; session length |
-| Confidentiality agreement | Recording consent, mutual confidentiality, anonymisation, turn on voice recording |
-| Warming-up question | Table "I": role and tasks |
-| Prototype hand-over and briefing | Link, screen sharing, what is clickable, role setup, small tasks, think aloud, "We are not testing you" |
-| **Scenario tables** | **One table per scenario of the flow**: header row `n \| scenario title`, the situation as first row, then the tasks; rows labelled **Expectation**, **Usage** (the task), **Understanding**, **Value** |
+| Confidentiality agreement | Recording consent, mutual confidentiality, anonymisation |
+| Check before you start | Invite questions, then turn on voice recording |
+| **Tasks** (`## Tasks`) | Opens with the 7-second rule note, stated once for all tasks. Then, each under its own `###` heading: Warming-up questions, Instructions to the prototype, one Task n per scenario, Overall impression |
+| Warming-up question | Own section `### Warming-up questions`; table "I": role and tasks |
+| Prototype hand-over and briefing | Own section `### Instructions to the <prototype / application / …>`: link, screen sharing, what is clickable, role setup, small tasks, think aloud, "We are not testing you" |
+| **Scenario tables** | **One table per scenario of the flow**, each under its own heading `### Task n`: header row `n \| scenario title`, the situation as first row, then the tasks; rows labelled **Expectation**, **Usage** (the task), **Understanding**, **Value** |
 | Overall impression | Value questions across the flow |
+| **Closing** (`## Closing`) | Starts directly before the closing table |
 | Closing and thank you | Open closing question, deliberate pause, thanks, turn off recording |
 
 Interviewer instructions are **italic** and never read aloud: `*Turn on voice recording.*`, `*[if issues – let them control your screen]*`, `*(Optional – if participant is not specific enough)*`, `*Deliberate pause.*`, and the rules for the lead interviewer (do not answer at once, **always apply the 7-second rule**, guide through prototype limits).
@@ -50,7 +54,7 @@ Interviewer instructions are **italic** and never read aloud: `*Turn on voice re
 - **One table per scenario, not per task.** A scenario is a situation with a goal of its own and holds one or more tasks. Every scenario serves a research objective; every objective is served by a scenario.
 - **Goal, not path.** Tasks are open-ended with the minimum information; they never name the button.
 - **Mindset per row.** Expectation → Usage → Understanding → Value.
-- **Questions are open and never lead.**
+- **Questions are open, short and never lead.** One sentence, one idea; long questions are split into several short ones, because questions in an interview put a high load on the participant.
 - **Time is checked.** Usability sessions take 60 minutes minimum; about 3–6 minutes per task; the rest is optional.
 - **Nothing invented.** Unknown details are `{detail needed: …}` placeholders and are listed after saving.
 
