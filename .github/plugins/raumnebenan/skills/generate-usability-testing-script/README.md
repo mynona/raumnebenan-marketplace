@@ -23,7 +23,7 @@ With a plan from `generate-research-plan` the skill reads objectives, participan
 |---|---|
 | 1 | **What is tested** and what it lets participants do · **was an interactive mockup prepared?** (mockup / live product or test environment / none) and the link or access · first round or follow-up round |
 | 2 | **The flow.** With a prototype or product the skill **inspects it read-only, derives the scenarios and tasks and drafts the questions itself**, then asks only the follow-up questions it still needs (objective per scenario, scope, role, task data). Without a mockup **you provide the scenarios and tasks**. Challenge: a scenario is a situation with a goal of its own; a task, not a feature tour; in flow order; a goal, not a path; serves an objective; fits the time · confirm the scenario overview |
-| 3 | Warming-up topics · closing questions (impression, priorities) · agreement and recording · lead, note taker, observers · session length and tool |
+| 3 | Process related questions · closing questions (impression, priorities) · agreement and recording · lead, note taker, observers · session length and tool |
 | 4 | Last check and change |
 
 ## Script structure
@@ -31,15 +31,15 @@ With a plan from `generate-research-plan` the skill reads objectives, participan
 | Section | Content |
 |---|---|
 | Title and Target groups | `# Script for <research-name>`, then `## Target groups` with one bullet per participant segment, as `<kind of user> (<segment or role>)` |
-| To do | Invitation sent, link tested, agreement ready, observers briefed |
+| To do | Invitation sent, link tested, agreement ready, observers briefed; always ends with the fixed disclaimer to try the script yourself before use |
 | Greetings and basic context | Audio check, thanks, introductions |
 | Why are we doing this? | What is tested and what participants can do with it |
 | Expectation Management | Not everything becomes part of the solution; speak openly; session length |
 | Confidentiality agreement | Recording consent, mutual confidentiality, anonymisation |
 | Check before you start | Invite questions, then turn on voice recording |
-| **Tasks** (`## Tasks`) | Opens with the 7-second rule note, stated once for all tasks. Then, each under its own `###` heading: Warming-up questions, Instructions to the prototype, one Task n per scenario, Overall impression |
-| Warming-up question | Own section `### Warming-up questions`; table "I": role and tasks |
-| Prototype hand-over and briefing | Own section `### Instructions to the <prototype / application / …>`: link, screen sharing, what is clickable, role setup, small tasks, think aloud, "We are not testing you" |
+| **Tasks** (`## Tasks`) | Opens with the 7-second rule note, stated once for all tasks. Then, each under its own `###` heading: Process related questions, Instructions to the prototype, one Task n per scenario, Overall impression |
+| Process related questions | Own section `### Process related questions`; table "I": first row role and main tasks, then questions about the process and tasks, last row the expectation question |
+| Prototype hand-over and briefing | Own section `### Instructions to the <prototype / application / …>`: link, screen sharing, what is clickable, role setup, small tasks, think aloud, "We are not testing you", "Any questions before we start with the tasks?" |
 | **Scenario tables** | **One table per scenario of the flow**, each under its own heading `### Task n`: header row `n \| scenario title`, the situation as first row, then the tasks; rows labelled **Expectation**, **Usage** (the task), **Understanding**, **Value** |
 | Overall impression | Value questions across the flow |
 | **Closing** (`## Closing`) | Starts directly before the closing table |

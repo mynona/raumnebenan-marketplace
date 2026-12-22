@@ -23,7 +23,7 @@ Semi structured moderated session. Screen recording and note taking.
 - Prepare the confidentiality agreement to share in the chat. (only if an agreement is needed)
 - Brief the observers: they pass questions to the lead interviewer and do not interrupt.
 - Test recording and screen sharing in <tool>.
-
+- Before you use this script with participants, try it for yourself and adjust the wording to your needs. *(Fixed disclaimer: always the last bullet, never changed or removed.)*
 ## Greetings and basic context
 
 Welcome, and thank you very much for your time.
@@ -48,6 +48,8 @@ Very important: Please feel free to speak openly to me whenever you discover som
 
 This interview will take roughly <duration>.
 
+Any questions?
+
 ### Confidentiality agreement
 
 To help us with our notetaking I kindly ask you if we can record this call. The recording will only be used for transcription and be deleted afterwards. Is this fine for you?
@@ -68,13 +70,15 @@ Please let us know if you have any questions before we start.
 
 *[7-second rule: count silently to seven after every question. If the participant asks you a question, do not answer it. Ask: "How would you do it?", "What do you think you can do here?", "What do you think it means?" or "How do you expect it should work?"]*
 
-### Warming-up questions
+### Process related questions
 
-| I | Warming-up questions |
+| I | Process related questions |
 |---|---|
-|  | **Please tell us a little bit about your tasks and your role with regards to <the tested feature or product>.** |
-|  | **How do you handle <this task or process> today? Which tools or processes do you use?** |
-|  | **How would you imagine a better solution would look like? What would help you?** *(Asked before showing the prototype, to understand expectations.)*|
+|  | **Please tell us a little bit about your role and your main tasks within <the organisation or context>.** |
+|  | **Think about your recent experience with <the process or task the tested solution supports>: how did you <do it>? How was that experience for you? Which tools or processes did you use?** |
+|  | (Optional) **Are there any challenges when <doing this task or process>?** |
+|  | (Optional) **<A question about what they need for the task and where they get it, for example inputs, information or approvals>** |
+|  | **Based on your feedback: How would you imagine a better solution would look like? What would help you?** *(Asked before showing the prototype, to understand expectations.)* |
 
 ### Instructions to the <prototype / application / product / test environment, as defined in round 1>
 
@@ -99,6 +103,8 @@ For each task, please **work through it and think aloud as you go — tell us wh
 For example, you might say *"I think this button will do this or that"* or *"I am looking for where to submit this"*. In case there are issues with the prototype itself I will support you.
 
 Important: **We are not testing you.** We are here to learn from you. We want to understand if our solution proposal meets your needs.
+
+Any questions before we start with the tasks?
 
 ### Task 1
 

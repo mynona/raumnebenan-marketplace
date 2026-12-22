@@ -10,16 +10,16 @@ Everything in this file is **guidance**.
 
 | # | Block | Form in the script |
 |---|---|---|
-| 0 | To do | Short checklist before the session: invitation sent, mockup link tested, agreement ready |
+| 0 | To do | Short checklist before the session: invitation sent, mockup link tested, agreement ready; always ends with the fixed disclaimer bullet (try the script yourself and adjust the wording before use) |
 | 1 | Greetings and basic context | Spoken lines: audio check, thanks, introduction of lead interviewer and note taker |
 | 2 | Why are we doing this? | Two spoken lines: early feedback on what, and what the improvements let the participant do |
-| 3 | Expectation management | Not everything shown becomes part of the solution; speak openly; session length |
+| 3 | Expectation management | Not everything shown becomes part of the solution; speak openly; session length; ends with "Any questions?" |
 | 4 | Confidentiality agreement and recording | Ask consent to record (transcription only, deleted afterwards); mutual confidentiality; anonymisation; hand out and sign |
 | 4a | Check before you start | Own section after the confidentiality agreement: invite questions; **turn on voice recording** |
-| 5 | Warming-up question | Own `### Warming-up questions` section, first in `## Tasks`. Table "I": role and tasks; sometimes how they do it today |
+| 5 | Process related questions | Own `### Process related questions` section, first in `## Tasks`. Table "I": first row role and main tasks; the other rows relate to the process and tasks the solution supports (recent experience, tools, optional challenges and inputs); last row the expectation question |
 | 6 | Prototype hand-over | Own `###` section "Instructions to the <prototype / application / …>" (shared by blocks 6–8). Link in the chat, participant opens it and shares the screen; fallback: let them control your screen |
 | 7 | Prototype briefing | What the first screen is; not everything is clickable (grey or black area shows what is); the **role setup** the participant takes on (company, name) |
-| 8 | Task briefing | Small tasks; finish each until you think you are done and say so; **think aloud** with a simple example; **"We are not testing you. We are here to learn from you."** |
+| 8 | Task briefing | Small tasks; finish each until you think you are done and say so; **think aloud** with a simple example; **"We are not testing you. We are here to learn from you."**; always followed by "Any questions before we start with the tasks?" before the first task |
 | 9 | Scenario tables | **One table per scenario of the application flow**, each under its own `### Task n` heading, holding the tasks of that scenario; see below |
 | 10 | Overall impression and priorities | Value questions across the flow: overall impression, benefit, what is missing, "if you could decide on the next top features…" |
 | 11 | Closing and thank you | Own `## Closing` section. One closing table; **deliberate pause**; thanks; **turn off recording device** |

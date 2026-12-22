@@ -2,6 +2,9 @@
 
 All notable changes to the `raumnebenan` plugin will be documented in this file.
 
+## 1.0.13
+- `generate-usability-testing-script` skill improved based on real world use case.
+
 ## 1.0.12
 - `generate-usability-testing-script` skill improved based on real world use case.
 
